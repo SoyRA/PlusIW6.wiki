@@ -7,7 +7,7 @@ Bienvenido a la wiki de PlusIW6!
 - Fácil de instalar
 
 ## Guía de instalación de PlusIW6
-- Puedes ver la guía para descargar e instalar PlusIW6 [aquí](/Cliente)
+- Puedes ver la guía para descargar e instalar PlusIW6 [aquí](../wiki/Cliente)
 
 ## Pedir ayuda
 Puedes pedir ayuda en el [Discord](http://discord.gg/w48zeR2) de PlusMaster (debes hacerlo en Inglés, salvo en el canal #chat_espanol que puedes hacerlo en Español).
