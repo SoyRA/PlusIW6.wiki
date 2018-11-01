@@ -1,0 +1,8 @@
+- [Inicio](../wiki)
+  - [Características](../wiki#características)
+  - [Guía de instalación de PlusIW6](../wiki#guía-de-instalación-de-plusiw6)
+  - [Pedir ayuda](../wiki#pedir-ayuda)
+  - [Reportar un fallo](../wiki#reportar-un-fallo-bug)
+- [Coming Soon ™](#)
+  - [Coming Soon ™](#)
+    - [Coming Soon ™](#)
