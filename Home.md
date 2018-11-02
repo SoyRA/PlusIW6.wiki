@@ -27,9 +27,18 @@ Puedes reportar un fallo en el [Discord](http://discord.gg/w48zeR2) de PlusIW6 (
 * Foto/Vídeo: Añade una captura de pantalla (o un vídeo) del fallo.
 
 ```
+// Reporte de un fallo
 - Tipo:
 - Descripción:
 - Pasos necesarios para reproducirse:
 - Crashdump:
 - Foto/Vídeo:
+
+
+// Bug Report
+- Type:
+- Description
+- Necessary steps to reproduce:
+- Crashdump:
+- Screenshot / Video:
 ```
