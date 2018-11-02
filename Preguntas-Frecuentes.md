@@ -1,19 +1,19 @@
 ## ¿Qué versiones del juego puedo usar para jugar por PlusIW6?
-- La última versión del juego en Steam.
-- Una copia pirata con sus archivos actualizados, como es el caso de XXX.
+- La última versión del juego en [Steam](https://store.steampowered.com/app/209160)
+- Una copia pirata con sus archivos actualizados, como es el caso de XXX
 - Descargar el juego desde [PlusMaster](http://plusmaster.ir/download/GHOSTS/)
 
 
 ## ¿Qué idiomas soporta PlusIW6?
-- Alemán
-- Español
-- Francés
-- Inglés
-- Italiano
-- Japonés
-- Polaco
-- Portugués
-- Ruso
+- ❓ Alemán
+- ❓ Español
+- ❓ Francés
+- ✔️ Inglés
+- ❓ Italiano
+- ❓ Japonés
+- ❓ Polaco
+- ❓ Portugués
+- ❓ Ruso
 
 
 ## ¿Necesito los DLCs?
@@ -22,7 +22,7 @@
 
 
 ## ¿Hay Matchmaking, servidores dedicados o algo?
-- Por ahora, no hay Matchmaking ni tampoco Servidores Dedicados. Lo único que puedes hacer es buscar la **lista de salas** desde el **Lanzador de PlusMaster**.
+- Por ahora, no hay Matchmaking ni tampoco Servidores Dedicados. Lo único que puedes hacer es buscar la [lista de salas](../wiki/Cliente#unirse-a-una-partida) desde el Lanzador de PlusMaster.
 
 
 ## Coming Soon ™
