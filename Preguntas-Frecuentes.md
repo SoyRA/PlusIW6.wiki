@@ -1,7 +1,7 @@
 ## ¿Qué versiones del juego puedo usar para jugar por PlusIW6?
-- La última versión del juego en [Steam](https://store.steampowered.com/app/209160)
-- Una copia pirata con sus archivos actualizados, como es el caso de XXX
-- Descargar el juego desde [PlusMaster](http://plusmaster.ir/download/GHOSTS/)
+- ❓ La última versión del juego en [Steam](https://store.steampowered.com/app/209160)
+- ❓ Una copia pirata con sus archivos actualizados, como es el caso de ???
+- ✔️ Descargar el juego desde [PlusMaster](http://plusmaster.ir/download/GHOSTS/)
 
 
 ## ¿Qué idiomas soporta PlusIW6?
