@@ -18,3 +18,77 @@
 - Debes activar el **UAC** mediante [EnableLUA](https://www.tenforums.com/tutorials/112488-enable-disable-user-account-control-uac-windows.html)
 - Debes activado el **UAC** en el [nivel por defecto](https://www.tenforums.com/tutorials/3577-change-user-account-control-uac-settings-windows-10-a.html)
 - Reinicia la PC cuando hayas aplicado ambos cambios
+
+
+## Abro PlusIW6.exe y obtengo un error diciendo "Your CPU does not reach minimum requirements"
+- Es un problema del juego, no de PlusMaster.
+- La comprobación de la CPU falla en algunos modelos de CPU que son más altos que los requisitos mínimos del sistema...y no tiene solución, por ahora.
+
+
+## Choque, congelación e inestabilidad general
+- Es un problema del juego, no de PlusMaster.
+- Todavía no hay una solución permanente, pero estos pasos están confirmados para que funcione para algunos usuarios.
+- Descargar los últimos controladores gráficos.
+- Instale las últimas actualizaciones de Windows, principalmente la actualización de DirectX [KB2670838](https://www.microsoft.com/es-ES/download/details.aspx?id=36805) en Windows 7.
+- Desactiva la Comunidad de Steam, Fraps o cualquier otra aplicación de superposición en el juego.
+- Ponga `Detalle del terreno` en `Desactivado` (`Terrain Detail = Off`).
+- Salir y comenzar el juego después de 2 o 3 cambios de mapa. El juego tiende a no borrar los assets no utilizados de la RAM/VRAM/SWAP.
+
+
+## Gráficos forzados al nivel más bajo incluso en los ajustes más altos
+- **SOLUCIÓN 1**
+  - Es un problema del juego, no de PlusMaster.
+  - Aquí hay un archivo de configuración rápida para aquellos que experimentan el error "Low graphics" incluso cuando están en los ajustes más altos: [config.cfg](https://pastebin.com/raw/PSjtzxEc)
+  - Recomendamos usar una herramienta de comparación ya que este juego utiliza ajustes específicos de hardware en el config.cfg
+  - Recomendamos personalizar la configuración según sus preferencias (como por ejemplo `r_aaaMode "FXAA"`)
+  - Haga que el archivo sea de sólo lectura. De lo contrario, el juego revertirá algunos cambios en el archivo.
+    - **AVISO** - Una vista previa del fallo se puede encontrar aquí: [YouTube](https://www.youtube.com/watch?v=-Xu39X0KPYE)
+    - **AVISO** - Para el modo multijugador, el archivo deberá ser llamado **config_mp.cfg**; dado que **config.cfg** es para el modo individual.
+- **SOLUCIÓN 2**
+  - Abre tu **config.cfg**
+  - Busca **seta r_usePrebuiltSpotShadow**
+  - Cambia su valor a **"Disabled"**
+
+
+## Ausencia de luz de bengala y linterna en la Misión 4 (Struck Down / Derribado)
+- Es un problema del juego, no de PlusMaster.
+- Abre tu **config.cfg**
+- Busca **seta r_dlightLimit**
+- Cambia su valor a **"4"**
+
+
+## Congelación en el menú
+- Es un problema del juego, no de PlusMaster.
+- Ponte en **Desconectado** en tu lista de amigos de Steam.
+
+
+## Stuttering
+- Es un problema del juego, no de PlusMaster.
+- Desactiva el modo **Pantalla Completa**
+- Desactiva el **Antialiasing**
+
+
+## Aceleración/espasmos aleatorios del ratón
+- Es un problema del juego, no de PlusMaster.
+- Abre tu **config.cfg**
+- Busca **seta r_elevatedPriority**
+- Cambia su valor a **"0"**
+
+
+## 0xc000007b Application Error
+- Es un problema del juego, no de PlusMaster.
+- Instala la última versión de [tiempos de ejecución de usuario final de DirectX](https://www.microsoft.com/es-ES/download/details.aspx?id=35)
+
+
+## Error during intialization: configure_mp.csv: EXE_ERR_COULDNT_CONFIGURE "Intel(R) Graphics HD4000"
+- Es un problema del juego, no de PlusMaster.
+- Descarga [este archivo](https://community.pcgamingwiki.com/files/file/45-call-of-duty-ghosts-configuration-files-fo-intel-hd4000/)
+- Extra su contenido en la carpeta **players2** del juego
+- Reemplace los archivos que diga
+- Inicie el juego y si pide que se inicie en modo seguro, seleccione NO.
+- En el juego no haga clic en Configuración óptima, ya que esto restablecerá los nuevos archivos de configuración.
+
+
+## Abro PlusIW6.exe y obtengo un error diciendo "Fatal Error: Your system memory (RAM) does not meet the minimum specification"
+- Es un problema del juego, no de PlusMaster.
+- El juego ha sido parcheado el 19 de noviembre de 2013 para cambiar la limitación de 6 GB; el juego ahora se ejecutará con 4 GB como mínimo de Memoria RAM.
