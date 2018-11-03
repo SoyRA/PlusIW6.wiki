@@ -1,6 +1,6 @@
 ## ¿Qué versiones del juego puedo usar para jugar por PlusIW6?
 - La última versión del juego en [Steam](https://store.steampowered.com/app/209160)
-- Una copia pirata con sus archivos completos (y preferiblemente actualizados), pero podrás verificar tus archivos usando el Launcher de PlusMaster (y por lo tanto, descargar lo que no esté bien).
+- Una copia pirata con sus archivos completos y actualizados, pero podrás verificar y descargar tus archivos usando el Launcher de PlusMaster.
 - Descargar el juego desde [PlusMaster](http://plusmaster.ir/download/GHOSTS/)
 
 
@@ -19,7 +19,7 @@
 
 
 ## ¿Necesito los DLCs?
-- No es obligatorio, salvo que quieras jugar a un mapa DLC.
+- No es obligatorio, salvo que quieras usar algo perteneciente a un DLC.
   - Recuerda que, si tienes el juego en Español, deberás conseguir los DLC en Español (y actualizados).
 
 
