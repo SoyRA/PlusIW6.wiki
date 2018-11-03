@@ -1,10 +1,12 @@
 ## ¿Qué versiones del juego puedo usar para jugar por PlusIW6?
-- ❓ La última versión del juego en [Steam](https://store.steampowered.com/app/209160)
-- ❓ Una copia pirata con sus archivos actualizados, como es el caso de ???
-- ✔️ Descargar el juego desde [PlusMaster](http://plusmaster.ir/download/GHOSTS/)
+- La última versión del juego en [Steam](https://store.steampowered.com/app/209160)
+- Una copia pirata con sus archivos completos (y preferiblemente actualizados), pero podrás verificar tus archivos usando el Launcher de PlusMaster (y por lo tanto, descargar lo que no esté bien).
+- Descargar el juego desde [PlusMaster](http://plusmaster.ir/download/GHOSTS/)
 
 
 ## ¿Qué idiomas soporta PlusIW6?
+- Aunque se ha probado solamente en **Inglés**, el resto de idiomas debería de funcionar.
+  - PD: Verificar tus archivos del juego con PlusMaster, es solo para el juego en Inglés...por ahora.
 - ❓ Alemán
 - ❓ Español
 - ❓ Francés
@@ -18,7 +20,7 @@
 
 ## ¿Necesito los DLCs?
 - No es obligatorio, salvo que quieras jugar a un mapa DLC.
-  - Recuerda que, si tienes el juego en Español, deberás conseguir los DLC en Español.
+  - Recuerda que, si tienes el juego en Español, deberás conseguir los DLC en Español (y actualizados).
 
 
 ## ¿Hay Matchmaking, servidores dedicados o algo?
