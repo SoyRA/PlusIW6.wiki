@@ -10,13 +10,17 @@ Tanto el Cliente como el Host necesitan cumplir los mismos requisitos para poder
 
 - Conexión a Internet
 - Una copia del [Call of Duty: Ghosts](https://store.steampowered.com/app/209160/) (no es obligatorio los DLCs para tener PlusIW6). Recuerda que puedes usar una [copia pirata](../wiki/Preguntas-Frecuentes#qué-versiones-del-juego-puedo-usar-para-jugar-por-plusiw6) en caso de no tener el juego comprado (tanto para el Cliente como para el Host)
+  - Software de terceros requerido (en caso que no lo tengas o no venga con tu copia del juego)
+  - [DirectX End-User Runtimes (June 2010)](https://www.microsoft.com/en-US/download/details.aspx?id=8109)
+  - [.NET Framework 4.0](https://www.microsoft.com/en-US/download/details.aspx?id=17718)
+  - [Visual C++ Redistributable 2012](https://www.microsoft.com/en-US/download/details.aspx?id=30679)
 - Tener instalado [SoftEther VPN Client](http://dl.plusmaster.ir/Software/softether-vpnclient-v4.28-9669-beta-2018.09.11-windows-x86_x64-intel.exe)
 - Permitir **PlusMaster.exe** e **PlusIW6.exe** en el Firewall de Windows (y en cualquier otro Firewall que tengas en uso)
 - Leer todo para no cometer errores
 
 ### Aviso
 - Puedes descargar CoD: G y sus DLCs desde el Launcher de PlusMaster.
-- Necesitas descargar e instalar el juego en [Inglés](../wiki/Preguntas-Frecuentes#qué-idiomas-soporta-plusiw6).
+- Revisa [¿Qué idiomas soporta PlusIW6?](../wiki/Preguntas-Frecuentes#qué-idiomas-soporta-plusiw6).
 
 
 ## Proceso de Instalación
