@@ -1,7 +1,7 @@
 Bienvenido a la wiki de PlusIW6!
 
 ## Características
-- Soporte para Cliente y Servidor (no servidor dedicado)
+- Soporte para Cliente y Host (no servidor dedicado o matchmaking)
 - Soporte para Modo Multijugador y Modo Extinción
 - Sistema de amigos
 - Fácil de instalar
