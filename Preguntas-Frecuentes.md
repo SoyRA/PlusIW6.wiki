@@ -6,7 +6,7 @@
 
 ## ¿Qué idiomas soporta PlusIW6?
 - Aunque se ha probado solamente en **Inglés**, el resto de idiomas debería de funcionar.
-  - PD: Verificar tus archivos del juego con PlusMaster, es solo para el juego en Inglés...por ahora.
+  - ⚠️ Verificar tus archivos del juego con PlusMaster, es solo para el juego en Inglés...por ahora.
 - ❓ Alemán
 - ❓ Español
 - ❓ Francés
