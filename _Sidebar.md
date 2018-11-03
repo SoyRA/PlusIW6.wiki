@@ -11,6 +11,3 @@
   - [Unirse a una partida](../wiki/Cliente#unirse-a-una-partida)
 - [Preguntas Frecuentes](../wiki/Preguntas-Frecuentes)
 - [Solución de problemas](../wiki/Solución-de-problemas)
-- [Coming Soon ™](#)
-  - [Coming Soon ™](#)
-    - [Coming Soon ™](#)
