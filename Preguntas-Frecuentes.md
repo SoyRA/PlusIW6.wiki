@@ -25,7 +25,8 @@
 - Por ahora, no hay Matchmaking ni tampoco Servidores Dedicados. Lo único que puedes hacer es buscar la [lista de salas](../wiki/Cliente#unirse-a-una-partida) desde el Lanzador de PlusMaster.
 
 
-## Coming Soon ™
-- Coming Soon ™
-  - Coming Soon ™
-    - Coming Soon ™
+## ¿Cómo puedo agregar amigos?
+- Debes [iniciar sesión](http://client.plusmaster.ir/login) en el sitio web de PlusMaster.
+- Debes ir a [amigos](http://client.plusmaster.ir/friends) y hacer click en la pestaña **Añadir Amigos**
+- Escribe el nombre de usuario de la persona que quieres añadir, y una vez que la encuentres haz click en el cuadro verde que dice **Enviar Invitación**
+- Puedes usar este vídeo como referencia: [PlusMaster: How to add friends?](https://www.youtube.com/watch?v=Go8WzaatqeU)
