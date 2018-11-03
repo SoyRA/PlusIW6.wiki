@@ -36,7 +36,7 @@ Suponiendo que ya tienes el juego base, sus DLCs (opcional) y SoftEther VPN Clie
 - Nuevamente en la pestaña **Downloads**, selecciona **PIW6 - Alpha** en el cuadro desplegable y dale click a **Verify Client** para verificar el estado de tus archivos de PlusIW6; una vez finalizado, y suponiendo que dio error, dale click a **Download**
   - Puedes verificar y descargar los archivos del juego y PlusIW6, usando [PIW6-Full-Updater.exe](http://dl.plusmaster.ir/Updater/PIW6-Full-Updater.exe). El cual deberás mover a la carpeta donde tienes CoD: G instalado y ejecutarlo como administrador.
 - Una vez que tengas todo bonito y correcto, vuelves a la pestaña **Library**, le das click derecho a **PlusIW6** y seleccionas **Play**
-  - Te preguntará si quieres unirte a la red de PM en el VPN. Si usas "Si", serás capaz de unirte a una partida, al igual que los demás serán capaces de unirte a la tuya. Si usas "No", tendrás el juego para tu solo.
+  - Te preguntará si quieres unirte a la red de PM en el VPN. Si usas "Si", serás capaz de unirte a una partida, al igual que los demás serán capaces de unirte a la tuya. Si usas "No", tendrás el juego para tí solo.
 - Si todo va bien, se abrirá el juego y podrás elegir entre jugar al **Modo Multijugador** y al **Modo Extinción**
 
 
@@ -47,8 +47,30 @@ Suponiendo que ya tienes el juego base, sus DLCs (opcional) y SoftEther VPN Clie
 <b>-</b> Si tenes 1 Gbps simétrico, 1 ms con todo el mundo, blablabla, pero pocos FPS y problemas de rendimiento, afectarás a todos.</p>
 </blockquote>
 
-- Coming Soon ™
+- **MODO MULTIJUGADOR**
+  - Primero debes haber hecho todo el [Proceso de Instalación](../wiki/Cliente#proceso-de-instalación)
+  - Haz click en **ONLINE PLAY** y espera a que se conecte a los servicios en línea (y que recupere los datos de tu perfil)
+  - Haz click en **PRIVATE MATCH**
+  - Listo, ahora puedes configurar todo a tu gusto. Los demás jugadores podrán unirse desde ahora (no necesariamente debes iniciar la partida primero). Cuando todo esté listo, le das click a **START MATCH**
+- **MODO EXTINCIÓN**
+  - Primero debes haber hecho todo el [Proceso de Instalación](../wiki/Cliente#proceso-de-instalación)
+  - Haz click en **EXTINCTION**
+  - Haz click en **ONLINE PLAY** y espera a que se conecte a los servicios en línea (y que recupere los datos de tu perfil)
+  - Haz click en **CUSTOM MATCH**
+  - Listo, ahora puedes configurar todo a tu gusto. Los demás jugadores podrán unirse desde ahora (no necesariamente debes iniciar la partida primero). Cuando todo esté listo, le das click a **START MATCH**
 
 
 ## Unirse a una partida
-- Coming Soon ™
+- **SIENDO AMIGOS**
+  - Primero debes haber hecho todo el [Proceso de Instalación](../wiki/Cliente#proceso-de-instalación)
+  - Segundo debes haber conectado con los servicios en línea (y que recupere los datos de tu perfil)
+  - Bueno...puedes ir a la pestaña **IW6 Lobbies** en el **Launcher** y hacer todo como digo en **NO SIENDO AMIGOS** :P 
+  - O bien, mirando tu lista de amigos desde el juego (pulsando **F2** o bien haciendo click en **Friends** abajo a la derecha)
+  - Seleccionas a tu amigo y haces click en **Join Game**
+- **NO SIENDO AMIGOS**
+  - Primero debes haber hecho todo el [Proceso de Instalación](../wiki/Cliente#proceso-de-instalación)
+  - Segundo debes haber conectado con los servicios en línea (y que recupere los datos de tu perfil)
+  - Ahora que tienes todo listo, deberás ir a la pestaña **IW6 Lobbies** en el **Launcher**
+  - Haz click derecho sobre la tabla en blanco, y selecciona **Refresh**. Si hay gente jugando, deberás ver que la tabla ahora tiene una o más partidas para elegir.
+  - Haz click derecho sobre alguno de los Lobbies que aparece, y selecciona **Join**
+  - Listo, vuelve al juego que estará conectando.
