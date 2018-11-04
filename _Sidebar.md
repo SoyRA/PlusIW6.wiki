@@ -11,3 +11,4 @@
   - [Unirse a una partida](../wiki/Cliente#unirse-a-una-partida)
 - [Preguntas Frecuentes](../wiki/Preguntas-Frecuentes)
 - [Solución de problemas](../wiki/Solución-de-problemas)
+- [Lista de Archivos](../wiki/Lista-de-Archivos)
