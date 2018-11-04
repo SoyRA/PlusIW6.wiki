@@ -25,6 +25,11 @@
   - Recuerda que, si tienes el juego en Español, deberás conseguir los DLC en Español (y actualizados).
 
 
+## ¿Cómo puedo verificar mis archivos?
+- Si tienes el juego en **Inglés**, puedes usar el **Launcher** de PlusMaster.
+- Para el resto de idiomas, puedes mirar la [Lista de Archivos](../wiki/Lista-de-Archivos)
+
+
 ## ¿Hay Matchmaking, servidores dedicados o algo?
 - Por ahora, no hay Matchmaking ni tampoco Servidores Dedicados. Lo único que puedes hacer es buscar la [lista de salas](../wiki/Cliente#unirse-a-una-partida) desde el Lanzador de PlusMaster.
 
