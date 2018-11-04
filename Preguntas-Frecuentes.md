@@ -2,6 +2,7 @@
 - La última versión del juego en [Steam](https://store.steampowered.com/app/209160)
 - Una copia pirata con sus archivos completos y actualizados, pero podrás verificar y descargar tus archivos usando el Launcher de PlusMaster.
 - Descargar el juego desde [PlusMaster](http://plusmaster.ir/download/GHOSTS/)
+- Descargar el juego con el [Launcher](../wiki/Cliente#proceso-de-instalación) de PlusMaster
 
 
 ## ¿Qué idiomas soporta PlusIW6?
