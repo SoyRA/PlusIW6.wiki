@@ -1,9 +1,15 @@
 Bienvenido a la wiki de PlusIW6!
 
 ## Características
-- Soporte para Cliente y Host (no servidor dedicado o matchmaking)
-- Soporte para Modo Multijugador y Modo Extinción
-- Sistema de amigos
+- Soporte para Multijugador
+- Soporte para Extinción
+- Soporte para Partida Privada
+- ~~Soporte para Matchmaking~~ (Coming Soon ™)
+- ~~Soporte para Servidores Dedicados~~ (Coming Soon ™)
+- Sistema de Amigos
+- Lista de Salas
+- Consola (externa)
+- ~~Anti-Cheat~~ (Coming Soon ™)
 - Fácil de instalar
 
 ## Guía de instalación de PlusIW6
