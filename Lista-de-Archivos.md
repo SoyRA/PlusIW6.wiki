@@ -1,6 +1,6 @@
 # Archivos de IW6
 - En esta parte de la Wiki encontrarás los **archivos** que usa el **CoD: G** y **PlusIW6**
-- También encontrarás un **[Checksum](XXX)** de los archivos, para que puedas verificar su estado sin necesidad de usar el Launcher (**solo para CoD: G**, no para PlusIW6)
+- También encontrarás un **[Checksum](../wiki/Lista-de-Archivos#checksums)** de los archivos, para que puedas verificar su estado sin necesidad de usar el Launcher (**solo para CoD: G**, no para PlusIW6)
 
 
 ## PlusIW6
