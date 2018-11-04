@@ -6,17 +6,18 @@
 
 
 ## ¿Qué idiomas soporta PlusIW6?
-- Aunque se ha probado solamente en **Inglés**, el resto de idiomas debería de funcionar.
-  - ⚠️ Verificar tus archivos del juego con PlusMaster, es solo para el juego en Inglés...por ahora.
-- ❓ Alemán
-- ❓ Español
-- ❓ Francés
-- ✔️ Inglés
-- ❓ Italiano
-- ❓ Japonés
-- ❓ Polaco
-- ❓ Portugués
-- ❓ Ruso
+- Aunque se ha probado solamente en **Inglés** y **Ruso**, el resto de idiomas debería de funcionar.
+  - ⚠️ Verificar tus archivos del juego con PlusMaster, es solo para el juego en Inglés.
+    - ❗ Debes tener tus archivos actualizados a la última versión de Steam (**3.15.2**).
+- Alemán
+- Español
+- Francés
+- Inglés
+- Italiano
+- Japonés
+- Polaco
+- Portugués
+- Ruso
 
 
 ## ¿Necesito los DLCs?
