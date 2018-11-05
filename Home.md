@@ -7,7 +7,7 @@ Bienvenido a la wiki de PlusIW6!
 - ~~Soporte para Matchmaking~~ (Coming Soon ™)
 - ~~Soporte para Servidores Dedicados~~ (Coming Soon ™)
 - Sistema de Amigos
-- Lista de Salas
+- Lista de Salas (en el Launcher, no en juego)
 - Consola (externa)
 - ~~Anti-Cheat~~ (Coming Soon ™)
 - Fácil de instalar
