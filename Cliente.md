@@ -9,12 +9,12 @@ Tanto el Cliente como el Host necesitan cumplir los mismos requisitos para poder
 
 
 - Conexión a Internet
-- Una copia del [Call of Duty: Ghosts](https://store.steampowered.com/app/209160/) (no es obligatorio los DLCs para tener PlusIW6). Recuerda que puedes usar una [copia pirata](../wiki/Preguntas-Frecuentes#qué-versiones-del-juego-puedo-usar-para-jugar-por-plusiw6) en caso de no tener el juego comprado (tanto para el Cliente como para el Host)
+- Una copia del [Call of Duty: Ghosts](https://store.steampowered.com/app/209160/) (no es obligatorio los [DLCs](../wiki/Preguntas-Frecuentes#necesito-los-dlcs) para tener PlusIW6). Recuerda que puedes usar una [copia pirata](../wiki/Preguntas-Frecuentes#qué-versiones-del-juego-puedo-usar-para-jugar-por-plusiw6) en caso de no tener el juego comprado (tanto para el Cliente como para el Host)
   - Software de terceros requerido (en caso que no lo tengas o no venga con tu copia del juego)
   - [DirectX End-User Runtimes (June 2010)](https://www.microsoft.com/en-US/download/details.aspx?id=8109)
   - [.NET Framework 4.0](https://www.microsoft.com/en-US/download/details.aspx?id=17718)
   - [Visual C++ Redistributable 2012](https://www.microsoft.com/en-US/download/details.aspx?id=30679)
-- Tener instalado [SoftEther VPN Client](http://dl.plusmaster.ir/Software/softether-vpnclient-v4.28-9669-beta-2018.09.11-windows-x86_x64-intel.exe)
+- Tener instalado [SoftEther VPN Client](http://dl.plusmaster.pro/Software/softether-vpnclient-v4.28-9669-beta-2018.09.11-windows-x86_x64-intel.exe)
 - Permitir **PlusMaster.exe** y **PlusIW6.exe** en el Firewall de Windows (y en cualquier otro Firewall que tengas en uso)
 - Leer todo para no cometer errores
 
@@ -27,7 +27,7 @@ Tanto el Cliente como el Host necesitan cumplir los mismos requisitos para poder
 Suponiendo que ya tienes el juego base, sus DLCs (opcional) y SoftEther VPN Client instalado...puedes continuar leyendo. :P 
 
 - Tener **SoftEther VPN Client** iniciado.
-- Descargar [PlusMasterInstaller.exe](http://dl.plusmaster.ir/Software/PlusMasterInstaller.exe) y moverlo a una carpeta vacia (por ejemplo **C:\PlusMaster**). 
+- Descargar [PlusMasterInstaller.exe](http://dl.plusmaster.pro/Software/PlusMasterInstaller.exe) y moverlo a una carpeta vacia (por ejemplo **C:\PlusMaster**). 
   - El Lanzador es global, no es solo para PlusIW6. :P 
 - Ejecutar **PlusMasterInstaller.exe** como administrador, y esperar a que termine de descargar todos los archivos necesarios.
   - Al finalizar, se abrirá **PlusMaster.exe**
@@ -38,7 +38,7 @@ Suponiendo que ya tienes el juego base, sus DLCs (opcional) y SoftEther VPN Clie
   - Si te pregunta sobre mover archivos no necesarios a una carpeta...depende de ti, quizás tienes una combinación de un crack para el SP y para el MP / Extinción usas PlusIW6.
   - Puedes repetir los pasos, pero seleccionando **PIW6 - DLC** para verificar y descargar los DLC.
 - Nuevamente en la pestaña **Downloads**, selecciona **PIW6 - Alpha** en el cuadro desplegable y dale click a **Verify Client** para verificar el estado de tus archivos de PlusIW6; una vez finalizado, y suponiendo que dio error, dale click a **Download**
-  - Puedes verificar y descargar los archivos del juego y PlusIW6, usando [PIW6-Full-Updater.exe](http://dl.plusmaster.ir/Updater/PIW6-Full-Updater.exe). El cual deberás mover a la carpeta donde tienes CoD: G instalado y ejecutarlo como administrador.
+  - Puedes verificar y descargar los archivos del juego y PlusIW6, usando [PIW6-Full-Updater.exe](http://dl.plusmaster.pro/Updater/PIW6-Full-Updater.exe). El cual deberás mover a la carpeta donde tienes CoD: G instalado y ejecutarlo como administrador.
 - Una vez que tengas todo bonito y correcto, vuelves a la pestaña **Library**, le das click derecho a **PlusIW6** y seleccionas **Play**
   - Te preguntará si quieres unirte a la red de PM en el VPN. Si usas "Si", serás capaz de unirte a una partida, al igual que los demás serán capaces de unirte a la tuya. Si usas "No", tendrás el juego para tí solo.
 - Si todo va bien, se abrirá el juego y podrás elegir entre jugar al **Modo Multijugador** y al **Modo Extinción**
