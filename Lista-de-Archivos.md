@@ -1340,6 +1340,60 @@ english\eng_soundfile68.pak
 ```
 
 
+## DLCs Extras
+- Solo estarán los nombres del resto de DLCs que ha tenido CoD: G
+```
+Festive Personalization Pack
+Wolf Skin
+Extra Slots Pack
+Elias Special Character
+Hesh Special Character
+Merrick Special Character
+Keegan Special Character
+Legend Pack - CPT Price
+Ducky Pack
+Circuit Pack
+Inferno Pack
+Space Cats Pack
+Legend Pack - Makarov
+Zakhaev Special Character
+Rorke Special Character
+Hazmat Special Character
+1987 Pack
+Eyeballs Pack
+Blunt Force Pack
+Hex Pack
+Heartlands Pack
+Molten Pack
+Legend Pack - Soap
+Squad Pack - Extinction
+Classic Ghost Pack
+Drill Instructor VO Pack
+Snoop Dogg VO Pack
+Bling Pack
+Extinction Pack
+Fitness Pack
+Koi Pack
+Heavy Metal Pack
+Unicorn Pack
+Spectrum Pack
+Astronaut Special Character
+Squad Pack - Resistance
+Leopard Pack
+Abstract Pack
+Flags of the World Pack
+Hydra Pack
+Skulls Pack
+Tattoo Pack
+Nebula Pack
+Weapon - The Ripper
+Weapon - The Maverick
+Blunt Force Character Pack
+Inferno Character Pack
+Bling Character Pack
+```
+
+
 ## Checksums
 - [IW6-MP.md5](../blob/master/Checksums/IW6-MP.md5)
   - No incluye Idiomas, SP ni DLCs.
