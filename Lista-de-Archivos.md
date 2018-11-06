@@ -1344,4 +1344,11 @@ english\eng_soundfile68.pak
   - No incluye Idiomas, SP ni DLCs.
 - [IW6-MP-Russian.md5](../blob/master/Checksums/IW6-MP-Russian.md5)
   - Solo incluye archivos afectados por el idioma ruso, no incluye SP ni DLCs.
-- **Coming Soon ™**
+- [IW6-DLC-Onslaught.md5](../blob/master/Checksums/IW6-DLC-Onslaught.md5)
+  - DLC en Inglés
+- [IW6-DLC-Devastation.md5](../blob/master/Checksums/IW6-DLC-Devastation.md5)
+  - DLC en Inglés
+- [IW6-DLC-Invasion.md5](../blob/master/Checksums/IW6-DLC-Invasion.md5)
+  - DLC en Inglés
+- [IW6-DLC-Nemesis.md5](../blob/master/Checksums/IW6-DLC-Nemesis.md5)
+  - DLC en Inglés
