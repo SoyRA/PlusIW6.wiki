@@ -1,6 +1,7 @@
 # Archivos de IW6
 - En esta parte de la Wiki encontrarás los **archivos** que usa el **CoD: G** y **PlusIW6**
 - También encontrarás un **[Checksum](../wiki/Lista-de-Archivos#checksums)** de los archivos, para que puedas verificar su estado sin necesidad de usar el Launcher (**solo para CoD: G**, no para PlusIW6)
+  - Los [Checksums](../wiki/Lista-de-Archivos#checksums) los puedes abrir con programas como [HashCheck](https://github.com/gurnec/HashCheck/), [QuickSFV](https://www.quicksfv.org/) o [Md5Checker](http://getmd5checker.com/)
 
 
 ## PlusIW6
