@@ -1147,6 +1147,198 @@ english\eng_soundfile64.pak
 ```
 
 
+## DLC 2: Devastation
+- Archivos del DLC **Devastation** de CoD: G
+```
+// Archivos Globales
+ef2_in_mov_01.bik
+ef2_in_mov_02.bik
+ef2_in_mov_03.bik
+ef2_in_mov_04.bik
+ef2_in_mov_05.bik
+ef2_nf_mov_01.bik
+ef2_nf_mov_02.bik
+ef2_nf_mov_03.bik
+ef2_nf_mov_04.bik
+ef2_nf_mov_05.bik
+ef2_nf_mov_06.bik
+mp_alien_beacon_intro.bik
+mp_alien_beacon_outro.bik
+mp_beacon_archer_vig.bik
+mp_beacon_archer_vig_nag_01.bik
+mp_beacon_archer_vig_nag_02.bik
+mp_alien_beacon.ff
+mp_alien_beacon_load.ff
+mp_alien_beacon_path.ff
+mp_battery3.ff
+mp_battery3_load.ff
+mp_battery3_path.ff
+mp_ca_behemoth.ff
+mp_ca_behemoth_load.ff
+mp_ca_behemoth_path.ff
+mp_ca_impact.ff
+mp_ca_impact_load.ff
+mp_ca_impact_path.ff
+mp_dome_ns.ff
+mp_dome_ns_load.ff
+mp_dome_ns_path.ff
+techsets_mp_alien_beacon.ff
+techsets_mp_battery3.ff
+techsets_mp_ca_behemoth.ff
+techsets_mp_ca_impact.ff
+techsets_mp_dome_ns.ff
+imagefile65.pak
+soundfile65.pak
+
+
+// Archivos de Idioma
+// Alemán ......: german\deu_
+// Español .....: spanish\spa_
+// Francés .....: french\fra_
+// Inglés ......: english\eng_
+// Italiano ....: italian\ita_
+// Japonés .....: japanese\jpn_
+// Polaco ......: polish\pol_
+// Portugués ...: portuguese\por_
+// Ruso ........: russian\rus_
+english\eng_mp_alien_beacon.ff
+english\eng_mp_battery3.ff
+english\eng_mp_ca_behemoth.ff
+english\eng_mp_ca_impact.ff
+english\eng_mp_dome_ns.ff
+english\eng_soundfile65.pak
+```
+
+
+## DLC 3: Invasion
+- Archivos del DLC **Invasion** de CoD: G
+```
+// Archivos Globales
+ef3_in_mov_01.bik
+ef3_in_mov_02.bik
+ef3_in_mov_03.bik
+ef3_nf_mov_01.bik
+ef3_nf_mov_02.bik
+ef3_nf_mov_03.bik
+mp_alien_dlc3_intro.bik
+mp_alien_dlc3_outro.bik
+mp_alien_dlc3.ff
+mp_alien_dlc3_load.ff
+mp_alien_dlc3_path.ff
+mp_dig.ff
+mp_dig_load.ff
+mp_dig_path.ff
+mp_favela_iw6.ff
+mp_favela_iw6_load.ff
+mp_favela_iw6_path.ff
+mp_pirate.ff
+mp_pirate_load.ff
+mp_pirate_path.ff
+mp_zulu.ff
+mp_zulu_load.ff
+mp_zulu_path.ff
+techsets_mp_alien_dlc3.ff
+techsets_mp_dig.ff
+techsets_mp_favela_iw6.ff
+techsets_mp_pirate.ff
+techsets_mp_zulu.ff
+imagefile66.pak
+soundfile66.pak
+
+
+// Archivos de Idioma
+// Alemán ......: german\deu_
+// Español .....: spanish\spa_
+// Francés .....: french\fra_
+// Inglés ......: english\eng_
+// Italiano ....: italian\ita_
+// Japonés .....: japanese\jpn_
+// Polaco ......: polish\pol_
+// Portugués ...: portuguese\por_
+// Ruso ........: russian\rus_
+english\eng_mp_alien_dlc3.ff
+english\eng_mp_dig.ff
+english\eng_mp_favela_iw6.ff
+english\eng_mp_pirate.ff
+english\eng_mp_zulu.ff
+english\eng_soundfile66.pak
+```
+
+
+## DLC 4: Nemesis
+- Archivos del DLC **Nemesis** de CoD: G
+```
+// Archivos Globales
+ef4_nf_mov_01.bik
+ef4_nf_mov_02.bik
+ef4_nf_mov_03.bik
+ef4_nf_mov_04.bik
+ef4_nf_mov_05.bik
+ef4_nf_mov_06.bik
+ef4_nf_mov_07.bik
+ef4_nf_mov_08.bik
+mp_alien_last_intro.bik
+mp_alien_last_outro.bik
+mp_shipment_ns_all_traps_prize.bik
+mp_shipment_ns_care_prize.bik
+mp_shipment_ns_carestrike.bik
+mp_shipment_ns_clip_01.bik
+mp_shipment_ns_clip_02.bik
+mp_shipment_ns_clip_03.bik
+mp_shipment_ns_clip_04.bik
+mp_shipment_ns_clip_05.bik
+mp_shipment_ns_clip_06.bik
+mp_shipment_ns_easter_egg.bik
+mp_shipment_ns_kem_prize.bik
+mp_shipment_ns_long_loop.bik
+mp_shipment_ns_trap_1_prize.bik
+mp_shipment_ns_trap_2_prize.bik
+mp_shipment_ns_trap_3_prize.bik
+mp_shipment_ns_turret_prize.bik
+mp_alien_last.ff
+mp_alien_last_load.ff
+mp_alien_last_path.ff
+mp_conflict.ff
+mp_conflict_load.ff
+mp_conflict_path.ff
+mp_mine.ff
+mp_mine_load.ff
+mp_mine_path.ff
+mp_shipment_ns.ff
+mp_shipment_ns_load.ff
+mp_shipment_ns_path.ff
+mp_zerosub.ff
+mp_zerosub_load.ff
+mp_zerosub_path.ff
+techsets_mp_alien_last.ff
+techsets_mp_conflict.ff
+techsets_mp_mine.ff
+techsets_mp_shipment_ns.ff
+techsets_mp_zerosub.ff
+dlc04.pak
+imagefile68.pak
+soundfile68.pak
+
+
+// Archivos de Idioma
+// Alemán ......: german\deu_
+// Español .....: spanish\spa_
+// Francés .....: french\fra_
+// Inglés ......: english\eng_
+// Italiano ....: italian\ita_
+// Japonés .....: japanese\jpn_
+// Polaco ......: polish\pol_
+// Portugués ...: portuguese\por_
+// Ruso ........: russian\rus_
+english\eng_mp_alien_last.ff
+english\eng_mp_conflict.ff
+english\eng_mp_mine.ff
+english\eng_mp_shipment_ns.ff
+english\eng_mp_zerosub.ff
+english\eng_soundfile68.pak
+```
+
+
 ## Checksums
 - [IW6-MP.md5](../blob/master/Checksums/IW6-MP.md5)
   - No incluye Idiomas, SP ni DLCs.
