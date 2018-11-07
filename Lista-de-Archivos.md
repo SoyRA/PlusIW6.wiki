@@ -1397,6 +1397,8 @@ Bling Character Pack
 ## Checksums
 - [IW6-MP.md5](../blob/master/Checksums/IW6-MP.md5)
   - No incluye Idiomas, SP ni DLCs.
+- ~~[IW6-MP-English.md5](../blob/master/Checksums/IW6-MP-English.md5)~~ Coming Soon ™
+  - Solo incluye archivos afectados por el idioma inglés, no incluye SP ni DLCs.
 - [IW6-MP-Russian.md5](../blob/master/Checksums/IW6-MP-Russian.md5)
   - Solo incluye archivos afectados por el idioma ruso, no incluye SP ni DLCs.
 - [IW6-DLC-Onslaught.md5](../blob/master/Checksums/IW6-DLC-Onslaught.md5)
