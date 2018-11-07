@@ -13,6 +13,13 @@
 - O bien, una vez abierto desde PlusMaster.exe y todo, puedes abrir directamente el **PlusIW6.exe**
 
 
+## Abro PlusIW6.exe y se queda en el Splash Screen (no veo la consola, no se abre el juego)
+- Puede ser que el servidor de PlusIW6 se encuentre con problemas, y debas volver a intentarlo más tarde.
+- Puedes volver a intentarlo al instante, hay ocasiones donde sucede esto y al volverlo a intentar a los 5 segundos, funciona. :P 
+- Limpia la **Caché DNS** en Windows (**cmd.exe** - **ipconfig /flushdns**) y luego reinicia la PC.
+- Debes activar el **UAC** mediante [EnableLUA](https://www.tenforums.com/tutorials/112488-enable-disable-user-account-control-uac-windows.html).
+
+
 ## Tengo 0 FPS en el menú principal y en todo el juego!
 - Es un problema del juego, no de PlusMaster.
 - Debes activar el **UAC** mediante [EnableLUA](https://www.tenforums.com/tutorials/112488-enable-disable-user-account-control-uac-windows.html)
