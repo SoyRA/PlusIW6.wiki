@@ -22,7 +22,7 @@
 ## ¿Necesito los DLCs?
 - No es obligatorio, salvo que quieras usar algo perteneciente a un DLC.
   - Recuerda que, si tienes el juego en Español, deberás conseguir los DLC en Español (y actualizados).
-- Puedes descargarlos con el [Launcher](../wiki/Cliente#proceso-de-instalación) de PlusMaster or desde [PlusMaster](http://dl.plusmaster.pro/Official-Games/Ghosts/DLC)
+- Puedes descargarlos con el [Launcher](../wiki/Cliente#proceso-de-instalación) de PlusMaster or desde [PlusMaster](http://dl.plusmaster.pro/?dir=Official-Games/Ghosts/DLC)
 
 
 ## ¿Cómo puedo verificar mis archivos?
