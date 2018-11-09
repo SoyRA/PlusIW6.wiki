@@ -1,3 +1,16 @@
+## Abro PlusMaster.exe, y cuando esta iniciando sesión, este se cierra con un error
+- Si tienes la opción de que **PlusMaster.exe** recuerde tus datos de inicio de sesión, te pasará esto. D:
+- Debes iniciar **SoftEther VPN Client**, y conectarte a la Red de PlusMaster. Una vez hecho esto, podrás volver a abrir **PlusMaster.exe** sin problemas.
+
+
+## No me puedo conectar a la Red de PlusMaster en SoftEther VPN Client
+- Puede ser que la Red se encuentre con problemas, y por eso no puedas conectarte. Y por lo tanto, tampoco podrás abrir el Launcher de PlusMaster porque te dará [error](../wiki/Soluci%C3%B3n-de-problemas/#abro-plusmasterexe-y-cuando-esta-iniciando-sesi%C3%B3n-este-se-cierra-con-un-error).
+- La única opción que tienes (además de esperar, preguntar en [Discord](http://discord.gg/w48zeR2), etc.) es que **desactives el Servicio** de **SoftEther VPN Client** (**SEVPNCLIENT**).
+  - **Opción A**: Abre un **cmd.exe** como administrador, y pon esto: `sc stop SEVPNCLIENT`
+  - **Opción B**: Puedes usar mi [SoftEther-VPN-Client.bat](https://pastebin.com/raw/ZHD0mTjh), que iniciará el servicio cuando quieras abrir el programa y lo detendrá cuando lo cierres. :P 
+    - Por el amor de dios, si usas la Opción B, no olvides de editar según corresponda. -.-"
+
+
 ## Abro PlusIW6.exe y obtengo un error diciendo "This Version is expired!"
 - Si no es un problema de PlusMaster, puedes intentar esto:
 - Limpiar las **Cookies** de PlusMaster en el Navegador que has usado para acceder a PlusMaster
@@ -17,7 +30,6 @@
 - Puede ser que el servidor de PlusIW6 se encuentre con problemas, y debas volver a intentarlo más tarde.
 - Puedes volver a intentarlo al instante, hay ocasiones donde sucede esto y al volverlo a intentar a los 5 segundos, funciona. :P 
 - Limpia la **Caché DNS** en Windows (**cmd.exe** - **ipconfig /flushdns**) y luego reinicia la PC.
-- Debes activar el **UAC** mediante [EnableLUA](https://www.tenforums.com/tutorials/112488-enable-disable-user-account-control-uac-windows.html).
 
 
 ## Tengo 0 FPS en el menú principal y en todo el juego!
