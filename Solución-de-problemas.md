@@ -4,7 +4,7 @@
 
 
 ## No me puedo conectar a la Red de PlusMaster en SoftEther VPN Client
-- Puede ser que la Red se encuentre con problemas, y por eso no puedas conectarte. Y por lo tanto, tampoco podrás abrir el Launcher de PlusMaster porque te dará [error](../wiki/Soluci%C3%B3n-de-problemas/#abro-plusmasterexe-y-cuando-esta-iniciando-sesi%C3%B3n-este-se-cierra-con-un-error).
+- Puede ser que la Red se encuentre con problemas, y por eso no puedas conectarte. Y por lo tanto, tampoco podrás abrir el Launcher de PlusMaster porque te dará [error](#abro-plusmasterexe-y-cuando-esta-iniciando-sesi%C3%B3n-este-se-cierra-con-un-error).
 - La única opción que tienes (además de esperar, preguntar en [Discord](http://discord.gg/w48zeR2), etc.) es que **desactives el Servicio** de **SoftEther VPN Client** (**SEVPNCLIENT**).
   - **Opción A**: Abre un **cmd.exe** como administrador, y pon esto: `sc stop SEVPNCLIENT`
   - **Opción B**: Puedes usar mi [SoftEther-VPN-Client.bat](https://pastebin.com/raw/ZHD0mTjh), que iniciará el servicio cuando quieras abrir el programa y lo detendrá cuando lo cierres. :P 
