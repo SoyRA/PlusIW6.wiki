@@ -39,6 +39,10 @@
 - Reinicia la PC cuando hayas aplicado ambos cambios
 
 
+## Minimizo el juego y este se cierra sin dar ningún error!
+- ¿Tienes **ReShade**, **SweetFX**, etc? porque, por ahora, es lo único que podría causar un problema así.
+
+
 ## Abro PlusIW6.exe y obtengo un error diciendo "Your CPU does not reach minimum requirements"
 - Es un problema del juego, no de PlusMaster.
 - La comprobación de la CPU falla en algunos modelos de CPU que son más altos que los requisitos mínimos del sistema...y no tiene solución, por ahora.
