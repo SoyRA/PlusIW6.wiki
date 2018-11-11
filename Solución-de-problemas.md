@@ -44,6 +44,10 @@
 - ¿Tienes **ReShade**, **SweetFX**, etc? porque, por ahora, es lo único que podría causar un problema así.
 
 
+## Quiero unirme a una sala, pero me dice "Unable to join game session"
+- Por ahora, aunque la **NAT** esté **Abierta**, ambos estén en la **PMN**, etc; deberán [agregarse como amigos](../wiki/Preguntas-Frecuentes#cómo-puedo-agregar-amigos) (solo uno de los dos debe hacerlo...y es posible que ambos deban reiniciar el juego).
+
+
 ## Abro PlusIW6.exe y obtengo un error diciendo "Your CPU does not reach minimum requirements"
 - Es un problema del juego, no de PlusMaster.
 - La comprobación de la CPU falla en algunos modelos de CPU que son más altos que los requisitos mínimos del sistema...y no tiene solución, por ahora.
