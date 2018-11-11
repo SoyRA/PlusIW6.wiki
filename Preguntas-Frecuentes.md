@@ -39,3 +39,4 @@
 - Debes ir a [amigos](http://client.plusmaster.ir/friends) y hacer click en la pestaña **Añadir Amigos**
 - Escribe el nombre de usuario de la persona que quieres añadir, y una vez que la encuentres haz click en el cuadro verde que dice **Enviar Invitación**
 - Puedes usar este vídeo como referencia: [PlusMaster: How to add friends?](https://www.youtube.com/watch?v=Go8WzaatqeU)
+  - Es probable que debas reiniciar el juego para que sean amigos.
