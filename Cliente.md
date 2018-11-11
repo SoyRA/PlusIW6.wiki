@@ -56,12 +56,14 @@ Suponiendo que ya tienes el juego base, sus DLCs (opcional) y SoftEther VPN Clie
   - Haz click en **ONLINE PLAY** y espera a que se conecte a los servicios en línea (y que recupere los datos de tu perfil)
   - Haz click en **PRIVATE MATCH**
   - Listo, ahora puedes configurar todo a tu gusto. Los demás jugadores podrán unirse desde ahora (no necesariamente debes iniciar la partida primero). Cuando todo esté listo, le das click a **START MATCH**
+    - Si no apareces en **IW6 Lobbies**, deberás de iniciar la partida primero.
 - **MODO EXTINCIÓN**
   - Primero debes haber hecho todo el [Proceso de Instalación](../wiki/Cliente#proceso-de-instalación)
   - Haz click en **EXTINCTION**
   - Haz click en **ONLINE PLAY** y espera a que se conecte a los servicios en línea (y que recupere los datos de tu perfil)
   - Haz click en **CUSTOM MATCH**
   - Listo, ahora puedes configurar todo a tu gusto. Los demás jugadores podrán unirse desde ahora (no necesariamente debes iniciar la partida primero). Cuando todo esté listo, le das click a **START MATCH**
+    - Si no apareces en **IW6 Lobbies**, deberás de iniciar la partida primero.
 
 
 ## Unirse a una partida
