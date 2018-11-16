@@ -34,6 +34,12 @@
 - Por ahora, no hay Matchmaking ni tampoco Servidores Dedicados. Lo único que puedes hacer es buscar la [lista de salas](../wiki/Cliente#unirse-a-una-partida) desde el Lanzador de PlusMaster.
 
 
+## ¿Debo abrir los Puertos?
+- Si tienes problema para unirte a partidas (o que los demás se unan a la tuya):
+  - Abre los Puertos **1116-1150** y **28910** en **TCP**
+  - Abre los Puertos **27900-27901**, **1116-1150**, **5165** y **3074** en **UDP**
+
+
 ## ¿Cómo puedo agregar amigos?
 - Debes [iniciar sesión](http://client.plusmaster.ir/login) en el sitio web de PlusMaster.
 - Debes ir a [amigos](http://client.plusmaster.ir/friends) y hacer click en la pestaña **Añadir Amigos**
