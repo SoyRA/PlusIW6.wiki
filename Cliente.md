@@ -33,6 +33,7 @@ Suponiendo que ya tienes el juego base, sus DLCs (opcional) y SoftEther VPN Clie
   - Al finalizar, se abrirá **PlusMaster.exe**
 - Notarás que **SoftEther VPN Client** se va a conectar (o se ha conectado) a una red llamada PlusMaster, eso está bien. Una vez que ya esté conectado, podrás iniciar sesión en el Launcher.
   - Debes crearte una cuenta en [PlusMaster](http://client.plusmaster.ir/register), te aviso que el idioma es **Persa**.
+    - Si tienes fallos en conectarte a la Red de PlusMaster, lee esto: [No me puedo conectar a la Red de PlusMaster en SoftEther VPN Client](https://github.com/SoyRA/PlusIW6/wiki/Soluci%C3%B3n-de-problemas#no-me-puedo-conectar-a-la-red-de-plusmaster-en-softether-vpn-client)
 - Aparecerás en la pestaña **Library**, y verás la portada de **PlusIW6**. Dale click derecho, luego click en **Select Game Location** y selecciona la carpeta donde tienes el **CoD: G** instalado (por ejemplo **C:\Juegos\CoD G**).
 - Ve a la pestaña **Downloads**, selecciona **PIW6 - Alpha** en el cuadro desplegable y dale click a **Verify Game** para verificar el estado de tus archivos del juego; una vez finalizado, y suponiendo que dio error, dale click a **Download**
   - Si te pregunta sobre mover archivos no necesarios a una carpeta...depende de ti, quizás tienes una combinación de un crack para el SP y para el MP / Extinción usas PlusIW6.
@@ -57,6 +58,7 @@ Suponiendo que ya tienes el juego base, sus DLCs (opcional) y SoftEther VPN Clie
   - Haz click en **PRIVATE MATCH**
   - Listo, ahora puedes configurar todo a tu gusto. Los demás jugadores podrán unirse desde ahora (no necesariamente debes iniciar la partida primero). Cuando todo esté listo, le das click a **START MATCH**
     - Si no apareces en **IW6 Lobbies**, deberás de iniciar la partida primero.
+    - Puede que debas leer esto: [¿Debo abrir los Puertos?](https://github.com/SoyRA/PlusIW6/wiki/Preguntas-Frecuentes#debo-abrir-los-puertos)
 - **MODO EXTINCIÓN**
   - Primero debes haber hecho todo el [Proceso de Instalación](../wiki/Cliente#proceso-de-instalación)
   - Haz click en **EXTINCTION**
@@ -64,15 +66,18 @@ Suponiendo que ya tienes el juego base, sus DLCs (opcional) y SoftEther VPN Clie
   - Haz click en **CUSTOM MATCH**
   - Listo, ahora puedes configurar todo a tu gusto. Los demás jugadores podrán unirse desde ahora (no necesariamente debes iniciar la partida primero). Cuando todo esté listo, le das click a **START MATCH**
     - Si no apareces en **IW6 Lobbies**, deberás de iniciar la partida primero.
+    - Puede que debas leer esto: [¿Debo abrir los Puertos?](https://github.com/SoyRA/PlusIW6/wiki/Preguntas-Frecuentes#debo-abrir-los-puertos)
 
 
 ## Unirse a una partida
 - **SIENDO AMIGOS**
+  - En caso que no sepas como ser amigos, lee esto: [¿Cómo puedo agregar amigos?](https://github.com/SoyRA/PlusIW6/wiki/Preguntas-Frecuentes#c%C3%B3mo-puedo-agregar-amigos)
   - Primero debes haber hecho todo el [Proceso de Instalación](../wiki/Cliente#proceso-de-instalación)
   - Segundo debes haber conectado con los servicios en línea (y que recupere los datos de tu perfil)
   - Bueno...puedes ir a la pestaña **IW6 Lobbies** en el **Launcher** y hacer todo como digo en **NO SIENDO AMIGOS** :P 
   - O bien, mirando tu lista de amigos desde el juego (pulsando **F2** o bien haciendo click en **Friends** abajo a la derecha)
   - Seleccionas a tu amigo y haces click en **Join Game**
+    - Si tienes problemas para unirte, lee esto: [Quiero unirme a una sala, pero me dice "Unable to join game session"](https://github.com/SoyRA/PlusIW6/wiki/Soluci%C3%B3n-de-problemas#quiero-unirme-a-una-sala-pero-me-dice-unable-to-join-game-session)
 - **NO SIENDO AMIGOS**
   - Primero debes haber hecho todo el [Proceso de Instalación](../wiki/Cliente#proceso-de-instalación)
   - Segundo debes haber conectado con los servicios en línea (y que recupere los datos de tu perfil)
@@ -80,3 +85,4 @@ Suponiendo que ya tienes el juego base, sus DLCs (opcional) y SoftEther VPN Clie
   - Haz click derecho sobre la tabla en blanco, y selecciona **Refresh**. Si hay gente jugando, deberás ver que la tabla ahora tiene una o más partidas para elegir.
   - Haz click derecho sobre alguno de los Lobbies que aparece, y selecciona **Join**
   - Listo, vuelve al juego que estará conectando.
+    - Si tienes problemas para unirte, lee esto: [Quiero unirme a una sala, pero me dice "Unable to join game session"](https://github.com/SoyRA/PlusIW6/wiki/Soluci%C3%B3n-de-problemas#quiero-unirme-a-una-sala-pero-me-dice-unable-to-join-game-session)
