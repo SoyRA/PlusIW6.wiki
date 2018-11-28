@@ -41,8 +41,8 @@
 
 
 ## ¿Cómo puedo agregar amigos?
-- Debes [iniciar sesión](http://client.plusmaster.ir/login) en el sitio web de PlusMaster.
-- Debes ir a [amigos](http://client.plusmaster.ir/friends) y hacer click en la pestaña **Añadir Amigos**
-- Escribe el nombre de usuario de la persona que quieres añadir, y una vez que la encuentres haz click en el cuadro verde que dice **Enviar Invitación**
-- Puedes usar este vídeo como referencia: [PlusMaster: How to add friends?](https://www.youtube.com/watch?v=Go8WzaatqeU)
+- Debes [iniciar sesión](http://www.plusmaster.pro/forum/login/) en el sitio web de PlusMaster.
+- Debes ir a [Search](http://www.plusmaster.pro/forum/search/) y hacer click en la pestaña **Member Search**
+- Escribe el nombre de usuario de la persona que quieres añadir, y una vez que la encuentres haz click en su usuario para acceder a su perfil.
+- Dale click a **Follow member** y listo.
   - Es probable que ambos deban reiniciar el juego para que sean amigos.
