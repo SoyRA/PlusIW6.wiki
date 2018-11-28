@@ -14,7 +14,7 @@ Tanto el Cliente como el Host necesitan cumplir los mismos requisitos para poder
   - [DirectX End-User Runtimes (June 2010)](https://www.microsoft.com/en-US/download/details.aspx?id=8109)
   - [.NET Framework 4.0](https://www.microsoft.com/en-US/download/details.aspx?id=17718)
   - [Visual C++ Redistributable 2012](https://www.microsoft.com/en-US/download/details.aspx?id=30679)
-- Tener instalado [SoftEther VPN Client](http://dl.plusmaster.pro/Software/softether-vpnclient-v4.28-9669-beta-2018.09.11-windows-x86_x64-intel.exe)
+- Tener instalado [SoftEther VPN Client](https://www.softether.org/5-download)
 - Permitir **PlusMaster.exe** y **PlusIW6.exe** en el Firewall de Windows (y en cualquier otro Firewall que tengas en uso)
 - Leer todo para no cometer errores
 
@@ -32,7 +32,7 @@ Suponiendo que ya tienes el juego base, sus DLCs (opcional) y SoftEther VPN Clie
 - Ejecutar **PlusMasterInstaller.exe** como administrador, y esperar a que termine de descargar todos los archivos necesarios.
   - Al finalizar, se abrirá **PlusMaster.exe**
 - Notarás que **SoftEther VPN Client** se va a conectar (o se ha conectado) a una red llamada PlusMaster, eso está bien. Una vez que ya esté conectado, podrás iniciar sesión en el Launcher.
-  - Debes crearte una cuenta en [PlusMaster](http://client.plusmaster.ir/register), te aviso que el idioma es **Persa**.
+  - Debes crearte una cuenta en [PlusMaster](http://www.plusmaster.pro/forum/register/).
     - Si tienes fallos en conectarte a la Red de PlusMaster, lee esto: [No me puedo conectar a la Red de PlusMaster en SoftEther VPN Client](https://github.com/SoyRA/PlusIW6/wiki/Soluci%C3%B3n-de-problemas#no-me-puedo-conectar-a-la-red-de-plusmaster-en-softether-vpn-client)
 - Aparecerás en la pestaña **Library**, y verás la portada de **PlusIW6**. Dale click derecho, luego click en **Select Game Location** y selecciona la carpeta donde tienes el **CoD: G** instalado (por ejemplo **C:\Juegos\CoD G**).
 - Ve a la pestaña **Downloads**, selecciona **PIW6 - Alpha** en el cuadro desplegable y dale click a **Verify Game** para verificar el estado de tus archivos del juego; una vez finalizado, y suponiendo que dio error, dale click a **Download**
