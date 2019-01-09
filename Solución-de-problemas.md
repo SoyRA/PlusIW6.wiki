@@ -4,6 +4,8 @@
 
 
 ## No me puedo conectar a la Red de PlusMaster en SoftEther VPN Client
+- Si tu problema es que directamente **NO TE APARECE NADA SOBRE PLUSMASTER** en el **SoftEther VPN Client**, puedes **Importar la Red** descargando el [PlusMaster.vpn](https://github.com/SoyRA/PlusIW6/blob/master/VPN/PlusMaster.vpn)
+  - Debes darle a **RAW**, luego a **Ctrl + S** y guardarlo (donde quieras) con el nombre de **PlusMaster.vpn** (una vez que lo hayas importado, puedes borrarlo).
 - Puede ser que la Red se encuentre con problemas, y por eso no puedas conectarte. Y por lo tanto, tampoco podrás abrir el Launcher de PlusMaster porque te dará [error](#abro-plusmasterexe-y-cuando-esta-iniciando-sesi%C3%B3n-este-se-cierra-con-un-error).
   - ⚠️ Debes cambiar el Puerto a **5555**. Por ahora es el problema principal (11/11/2018)
 - La única opción que tienes (además de esperar, preguntar en [Discord](http://discord.gg/w48zeR2), etc.) es que **desactives el Servicio** de **SoftEther VPN Client** (**SEVPNCLIENT**).
