@@ -53,7 +53,7 @@
   - En caso que no sepas como agregar/aceptar amigos, lee esto: [¿Cómo puedo agregar amigos?](../wiki/Preguntas-Frecuentes#c%C3%B3mo-puedo-agregar-amigos)
   - Primero debes haber hecho todo el [Proceso de Instalación](../wiki/Cliente#proceso-de-instalación).
   - Segundo debes haber conectado con los servicios en línea (y que recupere los datos de tu perfil).
-  - Miran tu lista de amigos desde el juego (pulsando **F2** o bien haciendo click en **Friends** abajo a la derecha).
+  - Mira tu lista de amigos desde el juego (pulsando **F2** o bien haciendo click en **Friends** abajo a la derecha).
   - Seleccionas a tu amigo y haces click en **Join Game**.
     - Puedes seguir los pasos de **NO SIENDO AMIGOS** incluso si son amigos.
     - Si tienes problemas para unirte, lee esto: [Quiero unirme a una sala, pero me dice "Unable to join game session"](../wiki/Soluci%C3%B3n-de-problemas#quiero-unirme-a-una-sala-pero-me-dice-unable-to-join-game-session).
