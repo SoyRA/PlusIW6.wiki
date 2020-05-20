@@ -12,7 +12,8 @@
 ## ¿Necesito los DLCs?
 - No es obligatorio, salvo que quieras usar algo perteneciente a un DLC.
   - Recuerda que, si tienes el juego en Español, deberás conseguir los DLC en Español (y actualizados).
-- Puedes descargarlos desde [PlusMaster](http://dl.plusmaster.pro/?dir=Official-Games/Ghosts/DLC) o con el [PlusMaster Launcher](../wiki/Cliente#proceso-de-instalación).
+- Puedes descargarlos con el [PlusMaster Launcher](../wiki/Cliente#proceso-de-instalación), desde [PlusMaster](http://dl.plusmaster.pro/?dir=Official-Games/Ghosts/DLC), [AlterWarez](https://dss0.cc/alterwarez/download/iw6_dlcs.torrent) o [Tienda IW6 DLC](https://idtech3.tk/CoD/IW6/).
+  - Todos los enlaces (excepto Steam) son para el Juego Base en Inglés.
 
 ## ¿Puedo tener el juego de Steam y PlusIW6 en la misma carpeta?
 - No, dado que PlusIW6 edita algunos [archivos del juego](../wiki/Lista-de-Archivos#plusiw6).
