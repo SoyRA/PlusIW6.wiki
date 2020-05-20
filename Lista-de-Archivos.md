@@ -1137,7 +1137,7 @@ soundfile64.pak
 // Italiano ....: italian\ita_
 // Japonés .....: japanese\jpn_
 // Polaco ......: polish\pol_
-// Portugués ...: portuguese\por_
+// Portugués ...: portuguese\por_ (este idioma tiene un archivo extra: por_patch_mp_alien_armory.ff)
 // Ruso ........: russian\rus_
 english\eng_mp_alien_armory.ff
 english\eng_mp_boneyard_ns.ff
@@ -1340,8 +1340,61 @@ english\eng_soundfile68.pak
 ```
 
 
+# DLC: Free Fall
+- Archivos del DLC **Free Fall** de CoD: G
+```
+// Archivos Globales
+- mp_descent.ffo
+```
+
+
+# DLC: Drill Instructor Voice Pack
+- Archivos del DLC **Drill Instructor Voice Pack** de CoD: G
+```
+// Archivos Globales
+- common_vo_mtx1_mp.ff
+- soundfile80.pak
+
+
+// Archivos de Idioma
+// Alemán ......: german\deu_
+// Español .....: spanish\spa_
+// Francés .....: french\fra_
+// Inglés ......: english\eng_
+// Italiano ....: italian\ita_
+// Japonés .....: japanese\jpn_
+// Polaco ......: polish\pol_
+// Portugués ...: portuguese\por_
+// Ruso ........: russian\rus_
+- english\eng_common_vo_mtx1_mp.ff
+```
+
+
+# DLC: Snoop Dogg Voice Pack
+- Archivos del DLC **Snoop Dogg Voice Pack** de CoD: G
+```
+// Archivos Globales
+- common_vo_mtx2_mp.ff
+- soundfile81.pak
+
+
+// Archivos de Idioma
+// Alemán ......: german\deu_
+// Español .....: spanish\spa_
+// Francés .....: french\fra_
+// Inglés ......: english\eng_
+// Italiano ....: italian\ita_
+// Japonés .....: japanese\jpn_
+// Polaco ......: polish\pol_
+// Portugués ...: portuguese\por_
+// Ruso ........: russian\rus_
+- english\eng_common_vo_mtx2_mp.ff
+```
+
+
 ## DLCs Extras
 - Solo estarán los nombres del resto de DLCs que ha tenido CoD: G
+  - Algunos se activan por licencia y no requieren archivos extras.
 ```
 Festive Personalization Pack
 Wolf Skin
