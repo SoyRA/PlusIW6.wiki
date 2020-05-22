@@ -1,30 +1,44 @@
 # Archivos de IW6
-- En esta parte de la Wiki encontrarás los **archivos** que usa el **CoD: G** y **PlusIW6**
-- También encontrarás un **[Checksum](../wiki/Lista-de-Archivos#checksums)** de los archivos, para que puedas verificar su estado sin necesidad de usar el Launcher (**solo para CoD: G**, no para PlusIW6)
-  - Los [Checksums](../wiki/Lista-de-Archivos#checksums) los puedes abrir con programas como [HashCheck](https://github.com/gurnec/HashCheck/), [QuickSFV](https://www.quicksfv.org/) o [Md5Checker](http://getmd5checker.com/)
+- En esta parte de la Wiki encontrarás los **archivos** que usa el **CoD: G** y **PlusIW6**.
+- También encontrarás un **[Checksum](../wiki/Lista-de-Archivos#checksums)** de los archivos, para que puedas verificar su estado sin necesidad de usar el Launcher.
+  - Los [Checksums](../wiki/Lista-de-Archivos#checksums) los puedes abrir con programas como [HashCheck](https://github.com/gurnec/HashCheck/), [QuickSFV](https://www.quicksfv.org/) o [Md5Checker](http://getmd5checker.com/).
 
 
 ## PlusIW6
-- Archivos de **PlusIW6**
+- Archivos de **PlusIW6**.
 ```
+// Descargados
 PlusIW6.exe
 LibPM.dll
 steam_api64.dll
+
+
+// Generados
+__PlusIW6 (Archivo Oculto)
+tmp
+main\recipes\cmr_history
+players2\config_mp.cfg
+players2\keys_mp.cfg
+players2\settings_c.zip.iw6
+players2\settings_m.zip.iw6
+Call Of Duty GhostsSettings.ini
 ```
 
 
 ## CoD: G
-- Archivos de **Call of Duty: Ghosts - Multijugador**
-  - No incluye el Modo Individual (SP), pero si el Modo Extinción
-  - No incluye ningún tipo de DLC
+- Archivos de **Call of Duty: Ghosts** (Campaña) y **Call of Duty: Ghosts - Multiplayer** (Extinción y Multijugador).
+  - No incluye ningún tipo de DLC.
 ```
 // Archivos Globales
 iw6mp64_ship.exe
-black.bik
-default.bik
-filler_load.bik
-startup.bik
-static.bik
+iw6sp64_ship.exe
+black_ice.ff
+black_ice_intro_tr.ff
+black_ice_outro_tr.ff
+carrier.ff
+clockwork.ff
+clockwork_end_tr.ff
+clockwork_start_tr.ff
 code_nvidia.ff
 code_nvidia_mp.ff
 code_post_gfx.ff
@@ -41,8 +55,34 @@ common_core_dlc_mp.ff
 common_core_dlc_updated_mp.ff
 common_core_mp.ff
 common_mp.ff
+cornered.ff
+cornered_end_tr.ff
+cornered_end_tr_exclude.ff
+cornered_start_tr.ff
+cornered_start_tr_exclude.ff
+deer_hunt.ff
+deer_hunt_beach_tr.ff
+deer_hunt_intro_tr.ff
 development.ff
 development_mp.ff
+enemyhq.ff
+factory.ff
+factory_intro_tr.ff
+factory_mid_tr.ff
+factory_outro_tr.ff
+flood.ff
+flood_end_tr.ff
+flood_intro_tr.ff
+flood_mid_tr.ff
+homecoming.ff
+homecoming_transient_beach_tr.ff
+homecoming_transient_intro_tr.ff
+homecoming_transient_recruits_tr.ff
+jungle_ghosts.ff
+las_vegas.ff
+las_vegas_transient_crasharea_tr.ff
+las_vegas_transient_hotel_tr.ff
+loki.ff
 mp_alien_town.ff
 mp_alien_town_load.ff
 mp_alien_town_path.ff
@@ -508,6 +548,13 @@ mp_warhawk_path.ff
 mp_zebra.ff
 mp_zebra_load.ff
 mp_zebra_path.ff
+nml.ff
+nml_trans_intro_tr.ff
+nml_trans_wolftown_tr.ff
+oilrocks.ff
+patch_black_ice.ff
+patch_carrier.ff
+patch_clockwork.ff
 patch_code_post_gfx.ff
 patch_code_post_gfx_mp.ff
 patch_code_pre_gfx.ff
@@ -519,6 +566,14 @@ patch_common_core_mp.ff
 patch_common_mp.ff
 patch_common_vo_mtx1_mp.ff
 patch_common_vo_mtx2_mp.ff
+patch_cornered.ff
+patch_deer_hunt.ff
+patch_enemyhq.ff
+patch_factory.ff
+patch_flood.ff
+patch_homecoming.ff
+patch_jungle_ghosts.ff
+patch_las_vegas.ff
 patch_mp_alien_armory.ff
 patch_mp_alien_armory_tu.ff
 patch_mp_alien_beacon.ff
@@ -558,8 +613,26 @@ patch_mp_warhawk.ff
 patch_mp_zebra.ff
 patch_mp_zerosub.ff
 patch_mp_zulu.ff
+patch_nml.ff
+patch_oilrocks.ff
+patch_prologue.ff
+patch_ship_graveyard.ff
+patch_skyway.ff
 patch_ui.ff
 patch_ui_mp.ff
+prologue.ff
+prologue_transient_ground_tr.ff
+prologue_transient_odin_tr.ff
+satfarm.ff
+satfarm_b.ff
+satfarm_start_tr.ff
+satfarm_start_tr_exclude.ff
+satfarm_tower_tr.ff
+satfarm_tower_tr_exclude.ff
+ship_graveyard.ff
+skyway.ff
+skyway_intro_tr.ff
+skyway_outro_tr.ff
 techsets_black_ice.ff
 techsets_carrier.ff
 techsets_clockwork.ff
@@ -711,176 +784,93 @@ soundfile59.pak
 soundfile60.pak
 soundfile62.pak
 soundfile67.pak
+installscript_209160.vdf
 installscript_209170.vdf
-_CommonRedist\DirectX\Jun2010\Apr2005_d3dx9_25_x64.cab
-_CommonRedist\DirectX\Jun2010\Apr2005_d3dx9_25_x86.cab
-_CommonRedist\DirectX\Jun2010\Apr2006_d3dx9_30_x64.cab
-_CommonRedist\DirectX\Jun2010\Apr2006_d3dx9_30_x86.cab
-_CommonRedist\DirectX\Jun2010\Apr2006_MDX1_x86.cab
-_CommonRedist\DirectX\Jun2010\Apr2006_MDX1_x86_Archive.cab
-_CommonRedist\DirectX\Jun2010\Apr2006_XACT_x64.cab
-_CommonRedist\DirectX\Jun2010\Apr2006_XACT_x86.cab
-_CommonRedist\DirectX\Jun2010\Apr2006_xinput_x64.cab
-_CommonRedist\DirectX\Jun2010\Apr2006_xinput_x86.cab
-_CommonRedist\DirectX\Jun2010\APR2007_d3dx10_33_x64.cab
-_CommonRedist\DirectX\Jun2010\APR2007_d3dx10_33_x86.cab
-_CommonRedist\DirectX\Jun2010\APR2007_d3dx9_33_x64.cab
-_CommonRedist\DirectX\Jun2010\APR2007_d3dx9_33_x86.cab
-_CommonRedist\DirectX\Jun2010\APR2007_XACT_x64.cab
-_CommonRedist\DirectX\Jun2010\APR2007_XACT_x86.cab
-_CommonRedist\DirectX\Jun2010\APR2007_xinput_x64.cab
-_CommonRedist\DirectX\Jun2010\APR2007_xinput_x86.cab
-_CommonRedist\DirectX\Jun2010\Aug2005_d3dx9_27_x64.cab
-_CommonRedist\DirectX\Jun2010\Aug2005_d3dx9_27_x86.cab
-_CommonRedist\DirectX\Jun2010\AUG2006_XACT_x64.cab
-_CommonRedist\DirectX\Jun2010\AUG2006_XACT_x86.cab
-_CommonRedist\DirectX\Jun2010\AUG2006_xinput_x64.cab
-_CommonRedist\DirectX\Jun2010\AUG2006_xinput_x86.cab
-_CommonRedist\DirectX\Jun2010\AUG2007_d3dx10_35_x64.cab
-_CommonRedist\DirectX\Jun2010\AUG2007_d3dx10_35_x86.cab
-_CommonRedist\DirectX\Jun2010\AUG2007_d3dx9_35_x64.cab
-_CommonRedist\DirectX\Jun2010\AUG2007_d3dx9_35_x86.cab
-_CommonRedist\DirectX\Jun2010\AUG2007_XACT_x64.cab
-_CommonRedist\DirectX\Jun2010\AUG2007_XACT_x86.cab
-_CommonRedist\DirectX\Jun2010\Aug2008_d3dx10_39_x64.cab
-_CommonRedist\DirectX\Jun2010\Aug2008_d3dx10_39_x86.cab
-_CommonRedist\DirectX\Jun2010\Aug2008_d3dx9_39_x64.cab
-_CommonRedist\DirectX\Jun2010\Aug2008_d3dx9_39_x86.cab
-_CommonRedist\DirectX\Jun2010\Aug2008_XACT_x64.cab
-_CommonRedist\DirectX\Jun2010\Aug2008_XACT_x86.cab
-_CommonRedist\DirectX\Jun2010\Aug2008_XAudio_x64.cab
-_CommonRedist\DirectX\Jun2010\Aug2008_XAudio_x86.cab
-_CommonRedist\DirectX\Jun2010\Aug2009_D3DCompiler_42_x64.cab
-_CommonRedist\DirectX\Jun2010\Aug2009_D3DCompiler_42_x86.cab
-_CommonRedist\DirectX\Jun2010\Aug2009_d3dcsx_42_x64.cab
-_CommonRedist\DirectX\Jun2010\Aug2009_d3dcsx_42_x86.cab
-_CommonRedist\DirectX\Jun2010\Aug2009_d3dx10_42_x64.cab
-_CommonRedist\DirectX\Jun2010\Aug2009_d3dx10_42_x86.cab
-_CommonRedist\DirectX\Jun2010\Aug2009_d3dx11_42_x64.cab
-_CommonRedist\DirectX\Jun2010\Aug2009_d3dx11_42_x86.cab
-_CommonRedist\DirectX\Jun2010\Aug2009_d3dx9_42_x64.cab
-_CommonRedist\DirectX\Jun2010\Aug2009_d3dx9_42_x86.cab
-_CommonRedist\DirectX\Jun2010\Aug2009_XACT_x64.cab
-_CommonRedist\DirectX\Jun2010\Aug2009_XACT_x86.cab
-_CommonRedist\DirectX\Jun2010\Aug2009_XAudio_x64.cab
-_CommonRedist\DirectX\Jun2010\Aug2009_XAudio_x86.cab
-_CommonRedist\DirectX\Jun2010\Dec2005_d3dx9_28_x64.cab
-_CommonRedist\DirectX\Jun2010\Dec2005_d3dx9_28_x86.cab
-_CommonRedist\DirectX\Jun2010\DEC2006_d3dx10_00_x64.cab
-_CommonRedist\DirectX\Jun2010\DEC2006_d3dx10_00_x86.cab
-_CommonRedist\DirectX\Jun2010\DEC2006_d3dx9_32_x64.cab
-_CommonRedist\DirectX\Jun2010\DEC2006_d3dx9_32_x86.cab
-_CommonRedist\DirectX\Jun2010\DEC2006_XACT_x64.cab
-_CommonRedist\DirectX\Jun2010\DEC2006_XACT_x86.cab
-_CommonRedist\DirectX\Jun2010\DSETUP.dll
-_CommonRedist\DirectX\Jun2010\dsetup32.dll
-_CommonRedist\DirectX\Jun2010\dxdllreg_x86.cab
-_CommonRedist\DirectX\Jun2010\DXSETUP.exe
-_CommonRedist\DirectX\Jun2010\dxupdate.cab
-_CommonRedist\DirectX\Jun2010\Feb2005_d3dx9_24_x64.cab
-_CommonRedist\DirectX\Jun2010\Feb2005_d3dx9_24_x86.cab
-_CommonRedist\DirectX\Jun2010\Feb2006_d3dx9_29_x64.cab
-_CommonRedist\DirectX\Jun2010\Feb2006_d3dx9_29_x86.cab
-_CommonRedist\DirectX\Jun2010\Feb2006_XACT_x64.cab
-_CommonRedist\DirectX\Jun2010\Feb2006_XACT_x86.cab
-_CommonRedist\DirectX\Jun2010\FEB2007_XACT_x64.cab
-_CommonRedist\DirectX\Jun2010\FEB2007_XACT_x86.cab
-_CommonRedist\DirectX\Jun2010\Feb2010_X3DAudio_x64.cab
-_CommonRedist\DirectX\Jun2010\Feb2010_X3DAudio_x86.cab
-_CommonRedist\DirectX\Jun2010\Feb2010_XACT_x64.cab
-_CommonRedist\DirectX\Jun2010\Feb2010_XACT_x86.cab
-_CommonRedist\DirectX\Jun2010\Feb2010_XAudio_x64.cab
-_CommonRedist\DirectX\Jun2010\Feb2010_XAudio_x86.cab
-_CommonRedist\DirectX\Jun2010\installscript.vdf
-_CommonRedist\DirectX\Jun2010\Jun2005_d3dx9_26_x64.cab
-_CommonRedist\DirectX\Jun2010\Jun2005_d3dx9_26_x86.cab
-_CommonRedist\DirectX\Jun2010\JUN2006_XACT_x64.cab
-_CommonRedist\DirectX\Jun2010\JUN2006_XACT_x86.cab
-_CommonRedist\DirectX\Jun2010\JUN2007_d3dx10_34_x64.cab
-_CommonRedist\DirectX\Jun2010\JUN2007_d3dx10_34_x86.cab
-_CommonRedist\DirectX\Jun2010\JUN2007_d3dx9_34_x64.cab
-_CommonRedist\DirectX\Jun2010\JUN2007_d3dx9_34_x86.cab
-_CommonRedist\DirectX\Jun2010\JUN2007_XACT_x64.cab
-_CommonRedist\DirectX\Jun2010\JUN2007_XACT_x86.cab
-_CommonRedist\DirectX\Jun2010\JUN2008_d3dx10_38_x64.cab
-_CommonRedist\DirectX\Jun2010\JUN2008_d3dx10_38_x86.cab
-_CommonRedist\DirectX\Jun2010\JUN2008_d3dx9_38_x64.cab
-_CommonRedist\DirectX\Jun2010\JUN2008_d3dx9_38_x86.cab
-_CommonRedist\DirectX\Jun2010\JUN2008_X3DAudio_x64.cab
-_CommonRedist\DirectX\Jun2010\JUN2008_X3DAudio_x86.cab
-_CommonRedist\DirectX\Jun2010\JUN2008_XACT_x64.cab
-_CommonRedist\DirectX\Jun2010\JUN2008_XACT_x86.cab
-_CommonRedist\DirectX\Jun2010\JUN2008_XAudio_x64.cab
-_CommonRedist\DirectX\Jun2010\JUN2008_XAudio_x86.cab
-_CommonRedist\DirectX\Jun2010\Jun2010_D3DCompiler_43_x64.cab
-_CommonRedist\DirectX\Jun2010\Jun2010_D3DCompiler_43_x86.cab
-_CommonRedist\DirectX\Jun2010\Jun2010_d3dcsx_43_x64.cab
-_CommonRedist\DirectX\Jun2010\Jun2010_d3dcsx_43_x86.cab
-_CommonRedist\DirectX\Jun2010\Jun2010_d3dx10_43_x64.cab
-_CommonRedist\DirectX\Jun2010\Jun2010_d3dx10_43_x86.cab
-_CommonRedist\DirectX\Jun2010\Jun2010_d3dx11_43_x64.cab
-_CommonRedist\DirectX\Jun2010\Jun2010_d3dx11_43_x86.cab
-_CommonRedist\DirectX\Jun2010\Jun2010_d3dx9_43_x64.cab
-_CommonRedist\DirectX\Jun2010\Jun2010_d3dx9_43_x86.cab
-_CommonRedist\DirectX\Jun2010\Jun2010_XACT_x64.cab
-_CommonRedist\DirectX\Jun2010\Jun2010_XACT_x86.cab
-_CommonRedist\DirectX\Jun2010\Jun2010_XAudio_x64.cab
-_CommonRedist\DirectX\Jun2010\Jun2010_XAudio_x86.cab
-_CommonRedist\DirectX\Jun2010\Mar2008_d3dx10_37_x64.cab
-_CommonRedist\DirectX\Jun2010\Mar2008_d3dx10_37_x86.cab
-_CommonRedist\DirectX\Jun2010\Mar2008_d3dx9_37_x64.cab
-_CommonRedist\DirectX\Jun2010\Mar2008_d3dx9_37_x86.cab
-_CommonRedist\DirectX\Jun2010\Mar2008_X3DAudio_x64.cab
-_CommonRedist\DirectX\Jun2010\Mar2008_X3DAudio_x86.cab
-_CommonRedist\DirectX\Jun2010\Mar2008_XACT_x64.cab
-_CommonRedist\DirectX\Jun2010\Mar2008_XACT_x86.cab
-_CommonRedist\DirectX\Jun2010\Mar2008_XAudio_x64.cab
-_CommonRedist\DirectX\Jun2010\Mar2008_XAudio_x86.cab
-_CommonRedist\DirectX\Jun2010\Mar2009_d3dx10_41_x64.cab
-_CommonRedist\DirectX\Jun2010\Mar2009_d3dx10_41_x86.cab
-_CommonRedist\DirectX\Jun2010\Mar2009_d3dx9_41_x64.cab
-_CommonRedist\DirectX\Jun2010\Mar2009_d3dx9_41_x86.cab
-_CommonRedist\DirectX\Jun2010\Mar2009_X3DAudio_x64.cab
-_CommonRedist\DirectX\Jun2010\Mar2009_X3DAudio_x86.cab
-_CommonRedist\DirectX\Jun2010\Mar2009_XACT_x64.cab
-_CommonRedist\DirectX\Jun2010\Mar2009_XACT_x86.cab
-_CommonRedist\DirectX\Jun2010\Mar2009_XAudio_x64.cab
-_CommonRedist\DirectX\Jun2010\Mar2009_XAudio_x86.cab
-_CommonRedist\DirectX\Jun2010\Nov2007_d3dx10_36_x64.cab
-_CommonRedist\DirectX\Jun2010\Nov2007_d3dx10_36_x86.cab
-_CommonRedist\DirectX\Jun2010\Nov2007_d3dx9_36_x64.cab
-_CommonRedist\DirectX\Jun2010\Nov2007_d3dx9_36_x86.cab
-_CommonRedist\DirectX\Jun2010\NOV2007_X3DAudio_x64.cab
-_CommonRedist\DirectX\Jun2010\NOV2007_X3DAudio_x86.cab
-_CommonRedist\DirectX\Jun2010\NOV2007_XACT_x64.cab
-_CommonRedist\DirectX\Jun2010\NOV2007_XACT_x86.cab
-_CommonRedist\DirectX\Jun2010\Nov2008_d3dx10_40_x64.cab
-_CommonRedist\DirectX\Jun2010\Nov2008_d3dx10_40_x86.cab
-_CommonRedist\DirectX\Jun2010\Nov2008_d3dx9_40_x64.cab
-_CommonRedist\DirectX\Jun2010\Nov2008_d3dx9_40_x86.cab
-_CommonRedist\DirectX\Jun2010\Nov2008_X3DAudio_x64.cab
-_CommonRedist\DirectX\Jun2010\Nov2008_X3DAudio_x86.cab
-_CommonRedist\DirectX\Jun2010\Nov2008_XACT_x64.cab
-_CommonRedist\DirectX\Jun2010\Nov2008_XACT_x86.cab
-_CommonRedist\DirectX\Jun2010\Nov2008_XAudio_x64.cab
-_CommonRedist\DirectX\Jun2010\Nov2008_XAudio_x86.cab
-_CommonRedist\DirectX\Jun2010\Oct2005_xinput_x64.cab
-_CommonRedist\DirectX\Jun2010\Oct2005_xinput_x86.cab
-_CommonRedist\DirectX\Jun2010\OCT2006_d3dx9_31_x64.cab
-_CommonRedist\DirectX\Jun2010\OCT2006_d3dx9_31_x86.cab
-_CommonRedist\DirectX\Jun2010\OCT2006_XACT_x64.cab
-_CommonRedist\DirectX\Jun2010\OCT2006_XACT_x86.cab
-_CommonRedist\DotNet\4.0\dotNetFx40_Full_x86_x64.exe
-_CommonRedist\DotNet\4.0\installscript.vdf
-_CommonRedist\DotNet\4.0\Microsoft .NET Framework 4.0.cmd
-_CommonRedist\vcredist\2012\installscript.vdf
-_CommonRedist\vcredist\2012\vcredist_x64.exe
-_CommonRedist\vcredist\2012\vcredist_x86.exe
-APEX\ApexFramework_x64.dll
-APEX\ApexParticles_x64.dll
+a10tabletin.bik
+a10tabletinterrupted.bik
+a10tabletout.bik
+black.bik
+black_ice_load.bik
+carrier_flashback_1.bik
+carrier_flashback_3.bik
+carrier_intro.bik
+carrier_load.bik
+carrier_promotion_end.bik
+carrier_sparrow_radar.bik
+carrier_test_2.bik
+clockwork_load.bik
+clockwork_vault_drill.bik
+clockwork_vault_scan.bik
+clockwork_vault_still.bik
+cornered_briefcase_intro.bik
+cornered_briefcase_loop.bik
+cornered_concert.bik
+cornered_directory.bik
+cornered_load.bik
+cornered_pda_activate.bik
+cornered_pda_upload.bik
+cornered_rorke_tv.bik
+cornered_security_cam.bik
+deer_hunt_load.bik
+default.bik
+dog_in.bik
+dog_out.bik
+ehq_tablet_intro.bik
+ehq_tablet_outro.bik
+enemyhq_load.bik
+factory_computer_pda.bik
+factory_computer_screensaver.bik
+factory_load.bik
+filler_load.bik
+flood_load.bik
+homecoming_load.bik
+jungle_ghosts_load.bik
+las_vegas_load.bik
+loki_ending_train.bik
+loki_load.bik
+loki_rog_intro_connecting.bik
+loki_rog_intro_launching_missiles.bik
+loki_rog_intro_offline.bik
+loki_rog_intro_rebooting.bik
+loki_rog_intro_target_locked.bik
+mission_preview_black_ice.bik
+mission_preview_carrier.bik
+mission_preview_clockwork.bik
+mission_preview_cornered.bik
+mission_preview_deer_hunt.bik
+mission_preview_enemyhq.bik
+mission_preview_factory.bik
+mission_preview_flood.bik
+mission_preview_homecoming.bik
+mission_preview_jungle_ghosts.bik
+mission_preview_las_vegas.bik
+mission_preview_loki.bik
+mission_preview_nml.bik
+mission_preview_oilrocks.bik
+mission_preview_prologue.bik
+mission_preview_satfarm.bik
+mission_preview_ship_graveyard.bik
+mission_preview_skyway.bik
+nml_load.bik
+oilrocks_load.bik
+payback_fade.bik
+prologue_load.bik
+prologue_odin_monitor_ng.bik
+satfarm_b_load.bik
+satfarm_holo_1.bik
+satfarm_holo_2.bik
+satfarm_load.bik
+satfarm_transition_ghost.bik
+ship_graveyard_load.bik
+skyway_load.bik
+startup.bik
+static.bik
+torpedo.bik
 APEX\APEX_Legacy_x64.dll
 APEX\APEX_Particles_x64.dll
 APEX\APEX_TurbulenceFS_x64.dll
+APEX\ApexFramework_x64.dll
+APEX\ApexParticles_x64.dll
 APEX\GFSDK_MultiRes.win64.dll
 APEX\GFSDK_PSM.win64.dll
 APEX\GFSDK_SSAO.win64.dll
@@ -1087,7 +1077,7 @@ readme.htm
 
 
 ## DLC 1: Onslaught
-- Archivos del DLC **Onslaught** de CoD: G
+- Archivos del DLC **Onslaught** de CoD: G.
 ```
 // Archivos Globales
 ef_dos_mov_01.bik
@@ -1149,7 +1139,7 @@ english\eng_soundfile64.pak
 
 
 ## DLC 2: Devastation
-- Archivos del DLC **Devastation** de CoD: G
+- Archivos del DLC **Devastation** de CoD: G.
 ```
 // Archivos Globales
 ef2_in_mov_01.bik
@@ -1212,7 +1202,7 @@ english\eng_soundfile65.pak
 
 
 ## DLC 3: Invasion
-- Archivos del DLC **Invasion** de CoD: G
+- Archivos del DLC **Invasion** de CoD: G.
 ```
 // Archivos Globales
 ef3_in_mov_01.bik
@@ -1267,7 +1257,7 @@ english\eng_soundfile66.pak
 
 
 ## DLC 4: Nemesis
-- Archivos del DLC **Nemesis** de CoD: G
+- Archivos del DLC **Nemesis** de CoD: G.
 ```
 // Archivos Globales
 ef4_nf_mov_01.bik
@@ -1341,19 +1331,19 @@ english\eng_soundfile68.pak
 
 
 # DLC: Free Fall
-- Archivos del DLC **Free Fall** de CoD: G
+- Archivos del DLC **Free Fall** de CoD: G.
 ```
 // Archivos Globales
-- mp_descent.ffo
+mp_descent.ffo
 ```
 
 
 # DLC: Drill Instructor Voice Pack
-- Archivos del DLC **Drill Instructor Voice Pack** de CoD: G
+- Archivos del DLC **Drill Instructor Voice Pack** de CoD: G.
 ```
 // Archivos Globales
-- common_vo_mtx1_mp.ff
-- soundfile80.pak
+common_vo_mtx1_mp.ff
+soundfile80.pak
 
 
 // Archivos de Idioma
@@ -1366,16 +1356,16 @@ english\eng_soundfile68.pak
 // Polaco ......: polish\pol_
 // Portugués ...: portuguese\por_
 // Ruso ........: russian\rus_
-- english\eng_common_vo_mtx1_mp.ff
+english\eng_common_vo_mtx1_mp.ff
 ```
 
 
 # DLC: Snoop Dogg Voice Pack
-- Archivos del DLC **Snoop Dogg Voice Pack** de CoD: G
+- Archivos del DLC **Snoop Dogg Voice Pack** de CoD: G.
 ```
 // Archivos Globales
-- common_vo_mtx2_mp.ff
-- soundfile81.pak
+common_vo_mtx2_mp.ff
+soundfile81.pak
 
 
 // Archivos de Idioma
@@ -1388,62 +1378,67 @@ english\eng_soundfile68.pak
 // Polaco ......: polish\pol_
 // Portugués ...: portuguese\por_
 // Ruso ........: russian\rus_
-- english\eng_common_vo_mtx2_mp.ff
+english\eng_common_vo_mtx2_mp.ff
 ```
 
 
 ## DLCs Extras
-- Solo estarán los nombres del resto de DLCs que ha tenido CoD: G
+- Solo estarán los nombres del resto de DLCs que ha tenido CoD: G.
   - Algunos se activan por licencia y no requieren archivos extras.
 ```
-Festive Personalization Pack
-Wolf Skin
-Extra Slots Pack
-Elias Special Character
-Hesh Special Character
-Merrick Special Character
-Keegan Special Character
-Legend Pack - CPT Price
-Ducky Pack
-Circuit Pack
-Inferno Pack
-Space Cats Pack
-Legend Pack - Makarov
-Zakhaev Special Character
-Rorke Special Character
-Hazmat Special Character
-1987 Pack
-Eyeballs Pack
-Blunt Force Pack
-Hex Pack
-Heartlands Pack
-Molten Pack
-Legend Pack - Soap
-Squad Pack - Extinction
+1987 Personalization Pack
+Abstract Personalization Pack
+Astronaut Character
+Bling Character
+Bling Personalization Pack
+Blunt Force Character
+Blunt Force Personalization Pack
+Circuit Personalization Pack
 Classic Ghost Pack
-Drill Instructor VO Pack
-Snoop Dogg VO Pack
-Bling Pack
-Extinction Pack
-Fitness Pack
-Koi Pack
-Heavy Metal Pack
-Unicorn Pack
-Spectrum Pack
-Astronaut Special Character
-Squad Pack - Resistance
-Leopard Pack
-Abstract Pack
+Ducky Personalization Pack
+Elias Character
+Extinction Personalization Pack
+Extra Slots Pack
+Eyeballs Personalization Pack
+Federation Patch
+Festive Pack
+Fitness Personalization Pack
 Flags of the World Pack
-Hydra Pack
-Skulls Pack
-Tattoo Pack
-Nebula Pack
-Weapon - The Ripper
-Weapon - The Maverick
-Blunt Force Character Pack
-Inferno Character Pack
-Bling Character Pack
+Ghost Character
+Hazmat Character
+Heartlands Personalization Pack
+Heavy Metal Personalization Pack
+Hesh Character
+Hex Personalization Pack
+Hydra Personalization Pack
+Inferno Character
+Inferno Personalization Pack
+Insignia Pack
+Into the Deep Patch
+Keegan Character
+Koi Personalization Pack
+Leopard Personalization Pack
+Makarov Legend Pack
+Merrick Character
+Molten Personalization Pack
+Nebula Personalization Pack
+No Man's Land Patch
+Price Legend Pack
+Rorke Character
+Skulls Personalization Pack
+Soap Legend Pack
+Space Cats Personalization Pack
+Spectrum Warrior
+Squad Pack - Extinction
+Squad Pack - Resistance
+Tattoo Personalization Pack
+Team Leader Pack
+The Maverick
+The Ripper
+The Watcher Patch
+Unicorn Personalization Pack
+Wolf Skin
+Zakhaev Character
 ```
 
 
