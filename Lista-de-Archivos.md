@@ -1306,7 +1306,6 @@ techsets_mp_conflict.ff
 techsets_mp_mine.ff
 techsets_mp_shipment_ns.ff
 techsets_mp_zerosub.ff
-dlc04.pak
 imagefile68.pak
 soundfile68.pak
 
@@ -1332,6 +1331,7 @@ english\eng_soundfile68.pak
 
 # DLC: Free Fall
 - Archivos del DLC **Free Fall** de CoD: G.
+  - Un Mapa Bonus gratuito.
 ```
 // Archivos Globales
 mp_descent.ffo
@@ -1442,18 +1442,183 @@ Zakhaev Character
 ```
 
 
+## Steamworks Common Redistributables
+- Originalmente se instala en `steamapps\common\Steamworks Shared`, pero posiblemente lo tengas en tu carpeta del Juego Base como `_CommonRedist`. :P 
+  - Solo son las librerías necesarias para el juego: [Visual C++ 2012 Redistributable](https://www.microsoft.com/en-US/download/details.aspx?id=30679) - [DirectX End-User Runtimes (June 2010)](https://www.microsoft.com/en-US/download/details.aspx?id=8109) - [.NET Framework 4.0](https://www.microsoft.com/en-US/download/details.aspx?id=17718)
+```
+_CommonRedist\DirectX\Jun2010\DXSETUP.exe
+_CommonRedist\DirectX\Jun2010\installscript.vdf
+_CommonRedist\DirectX\Jun2010\DSETUP.dll
+_CommonRedist\DirectX\Jun2010\dsetup32.dll
+_CommonRedist\DirectX\Jun2010\Apr2005_d3dx9_25_x64.cab
+_CommonRedist\DirectX\Jun2010\Apr2005_d3dx9_25_x86.cab
+_CommonRedist\DirectX\Jun2010\Apr2006_d3dx9_30_x64.cab
+_CommonRedist\DirectX\Jun2010\Apr2006_d3dx9_30_x86.cab
+_CommonRedist\DirectX\Jun2010\Apr2006_MDX1_x86.cab
+_CommonRedist\DirectX\Jun2010\Apr2006_MDX1_x86_Archive.cab
+_CommonRedist\DirectX\Jun2010\Apr2006_XACT_x64.cab
+_CommonRedist\DirectX\Jun2010\Apr2006_XACT_x86.cab
+_CommonRedist\DirectX\Jun2010\Apr2006_xinput_x64.cab
+_CommonRedist\DirectX\Jun2010\Apr2006_xinput_x86.cab
+_CommonRedist\DirectX\Jun2010\APR2007_d3dx10_33_x64.cab
+_CommonRedist\DirectX\Jun2010\APR2007_d3dx10_33_x86.cab
+_CommonRedist\DirectX\Jun2010\APR2007_d3dx9_33_x64.cab
+_CommonRedist\DirectX\Jun2010\APR2007_d3dx9_33_x86.cab
+_CommonRedist\DirectX\Jun2010\APR2007_XACT_x64.cab
+_CommonRedist\DirectX\Jun2010\APR2007_XACT_x86.cab
+_CommonRedist\DirectX\Jun2010\APR2007_xinput_x64.cab
+_CommonRedist\DirectX\Jun2010\APR2007_xinput_x86.cab
+_CommonRedist\DirectX\Jun2010\Aug2005_d3dx9_27_x64.cab
+_CommonRedist\DirectX\Jun2010\Aug2005_d3dx9_27_x86.cab
+_CommonRedist\DirectX\Jun2010\AUG2006_XACT_x64.cab
+_CommonRedist\DirectX\Jun2010\AUG2006_XACT_x86.cab
+_CommonRedist\DirectX\Jun2010\AUG2006_xinput_x64.cab
+_CommonRedist\DirectX\Jun2010\AUG2006_xinput_x86.cab
+_CommonRedist\DirectX\Jun2010\AUG2007_d3dx10_35_x64.cab
+_CommonRedist\DirectX\Jun2010\AUG2007_d3dx10_35_x86.cab
+_CommonRedist\DirectX\Jun2010\AUG2007_d3dx9_35_x64.cab
+_CommonRedist\DirectX\Jun2010\AUG2007_d3dx9_35_x86.cab
+_CommonRedist\DirectX\Jun2010\AUG2007_XACT_x64.cab
+_CommonRedist\DirectX\Jun2010\AUG2007_XACT_x86.cab
+_CommonRedist\DirectX\Jun2010\Aug2008_d3dx10_39_x64.cab
+_CommonRedist\DirectX\Jun2010\Aug2008_d3dx10_39_x86.cab
+_CommonRedist\DirectX\Jun2010\Aug2008_d3dx9_39_x64.cab
+_CommonRedist\DirectX\Jun2010\Aug2008_d3dx9_39_x86.cab
+_CommonRedist\DirectX\Jun2010\Aug2008_XACT_x64.cab
+_CommonRedist\DirectX\Jun2010\Aug2008_XACT_x86.cab
+_CommonRedist\DirectX\Jun2010\Aug2008_XAudio_x64.cab
+_CommonRedist\DirectX\Jun2010\Aug2008_XAudio_x86.cab
+_CommonRedist\DirectX\Jun2010\Aug2009_D3DCompiler_42_x64.cab
+_CommonRedist\DirectX\Jun2010\Aug2009_D3DCompiler_42_x86.cab
+_CommonRedist\DirectX\Jun2010\Aug2009_d3dcsx_42_x64.cab
+_CommonRedist\DirectX\Jun2010\Aug2009_d3dcsx_42_x86.cab
+_CommonRedist\DirectX\Jun2010\Aug2009_d3dx10_42_x64.cab
+_CommonRedist\DirectX\Jun2010\Aug2009_d3dx10_42_x86.cab
+_CommonRedist\DirectX\Jun2010\Aug2009_d3dx11_42_x64.cab
+_CommonRedist\DirectX\Jun2010\Aug2009_d3dx11_42_x86.cab
+_CommonRedist\DirectX\Jun2010\Aug2009_d3dx9_42_x64.cab
+_CommonRedist\DirectX\Jun2010\Aug2009_d3dx9_42_x86.cab
+_CommonRedist\DirectX\Jun2010\Aug2009_XACT_x64.cab
+_CommonRedist\DirectX\Jun2010\Aug2009_XACT_x86.cab
+_CommonRedist\DirectX\Jun2010\Aug2009_XAudio_x64.cab
+_CommonRedist\DirectX\Jun2010\Aug2009_XAudio_x86.cab
+_CommonRedist\DirectX\Jun2010\Dec2005_d3dx9_28_x64.cab
+_CommonRedist\DirectX\Jun2010\Dec2005_d3dx9_28_x86.cab
+_CommonRedist\DirectX\Jun2010\DEC2006_d3dx10_00_x64.cab
+_CommonRedist\DirectX\Jun2010\DEC2006_d3dx10_00_x86.cab
+_CommonRedist\DirectX\Jun2010\DEC2006_d3dx9_32_x64.cab
+_CommonRedist\DirectX\Jun2010\DEC2006_d3dx9_32_x86.cab
+_CommonRedist\DirectX\Jun2010\DEC2006_XACT_x64.cab
+_CommonRedist\DirectX\Jun2010\DEC2006_XACT_x86.cab
+_CommonRedist\DirectX\Jun2010\dxdllreg_x86.cab
+_CommonRedist\DirectX\Jun2010\dxupdate.cab
+_CommonRedist\DirectX\Jun2010\Feb2005_d3dx9_24_x64.cab
+_CommonRedist\DirectX\Jun2010\Feb2005_d3dx9_24_x86.cab
+_CommonRedist\DirectX\Jun2010\Feb2006_d3dx9_29_x64.cab
+_CommonRedist\DirectX\Jun2010\Feb2006_d3dx9_29_x86.cab
+_CommonRedist\DirectX\Jun2010\Feb2006_XACT_x64.cab
+_CommonRedist\DirectX\Jun2010\Feb2006_XACT_x86.cab
+_CommonRedist\DirectX\Jun2010\FEB2007_XACT_x64.cab
+_CommonRedist\DirectX\Jun2010\FEB2007_XACT_x86.cab
+_CommonRedist\DirectX\Jun2010\Feb2010_X3DAudio_x64.cab
+_CommonRedist\DirectX\Jun2010\Feb2010_X3DAudio_x86.cab
+_CommonRedist\DirectX\Jun2010\Feb2010_XACT_x64.cab
+_CommonRedist\DirectX\Jun2010\Feb2010_XACT_x86.cab
+_CommonRedist\DirectX\Jun2010\Feb2010_XAudio_x64.cab
+_CommonRedist\DirectX\Jun2010\Feb2010_XAudio_x86.cab
+_CommonRedist\DirectX\Jun2010\Jun2005_d3dx9_26_x64.cab
+_CommonRedist\DirectX\Jun2010\Jun2005_d3dx9_26_x86.cab
+_CommonRedist\DirectX\Jun2010\JUN2006_XACT_x64.cab
+_CommonRedist\DirectX\Jun2010\JUN2006_XACT_x86.cab
+_CommonRedist\DirectX\Jun2010\JUN2007_d3dx10_34_x64.cab
+_CommonRedist\DirectX\Jun2010\JUN2007_d3dx10_34_x86.cab
+_CommonRedist\DirectX\Jun2010\JUN2007_d3dx9_34_x64.cab
+_CommonRedist\DirectX\Jun2010\JUN2007_d3dx9_34_x86.cab
+_CommonRedist\DirectX\Jun2010\JUN2007_XACT_x64.cab
+_CommonRedist\DirectX\Jun2010\JUN2007_XACT_x86.cab
+_CommonRedist\DirectX\Jun2010\JUN2008_d3dx10_38_x64.cab
+_CommonRedist\DirectX\Jun2010\JUN2008_d3dx10_38_x86.cab
+_CommonRedist\DirectX\Jun2010\JUN2008_d3dx9_38_x64.cab
+_CommonRedist\DirectX\Jun2010\JUN2008_d3dx9_38_x86.cab
+_CommonRedist\DirectX\Jun2010\JUN2008_X3DAudio_x64.cab
+_CommonRedist\DirectX\Jun2010\JUN2008_X3DAudio_x86.cab
+_CommonRedist\DirectX\Jun2010\JUN2008_XACT_x64.cab
+_CommonRedist\DirectX\Jun2010\JUN2008_XACT_x86.cab
+_CommonRedist\DirectX\Jun2010\JUN2008_XAudio_x64.cab
+_CommonRedist\DirectX\Jun2010\JUN2008_XAudio_x86.cab
+_CommonRedist\DirectX\Jun2010\Jun2010_D3DCompiler_43_x64.cab
+_CommonRedist\DirectX\Jun2010\Jun2010_D3DCompiler_43_x86.cab
+_CommonRedist\DirectX\Jun2010\Jun2010_d3dcsx_43_x64.cab
+_CommonRedist\DirectX\Jun2010\Jun2010_d3dcsx_43_x86.cab
+_CommonRedist\DirectX\Jun2010\Jun2010_d3dx10_43_x64.cab
+_CommonRedist\DirectX\Jun2010\Jun2010_d3dx10_43_x86.cab
+_CommonRedist\DirectX\Jun2010\Jun2010_d3dx11_43_x64.cab
+_CommonRedist\DirectX\Jun2010\Jun2010_d3dx11_43_x86.cab
+_CommonRedist\DirectX\Jun2010\Jun2010_d3dx9_43_x64.cab
+_CommonRedist\DirectX\Jun2010\Jun2010_d3dx9_43_x86.cab
+_CommonRedist\DirectX\Jun2010\Jun2010_XACT_x64.cab
+_CommonRedist\DirectX\Jun2010\Jun2010_XACT_x86.cab
+_CommonRedist\DirectX\Jun2010\Jun2010_XAudio_x64.cab
+_CommonRedist\DirectX\Jun2010\Jun2010_XAudio_x86.cab
+_CommonRedist\DirectX\Jun2010\Mar2008_d3dx10_37_x64.cab
+_CommonRedist\DirectX\Jun2010\Mar2008_d3dx10_37_x86.cab
+_CommonRedist\DirectX\Jun2010\Mar2008_d3dx9_37_x64.cab
+_CommonRedist\DirectX\Jun2010\Mar2008_d3dx9_37_x86.cab
+_CommonRedist\DirectX\Jun2010\Mar2008_X3DAudio_x64.cab
+_CommonRedist\DirectX\Jun2010\Mar2008_X3DAudio_x86.cab
+_CommonRedist\DirectX\Jun2010\Mar2008_XACT_x64.cab
+_CommonRedist\DirectX\Jun2010\Mar2008_XACT_x86.cab
+_CommonRedist\DirectX\Jun2010\Mar2008_XAudio_x64.cab
+_CommonRedist\DirectX\Jun2010\Mar2008_XAudio_x86.cab
+_CommonRedist\DirectX\Jun2010\Mar2009_d3dx10_41_x64.cab
+_CommonRedist\DirectX\Jun2010\Mar2009_d3dx10_41_x86.cab
+_CommonRedist\DirectX\Jun2010\Mar2009_d3dx9_41_x64.cab
+_CommonRedist\DirectX\Jun2010\Mar2009_d3dx9_41_x86.cab
+_CommonRedist\DirectX\Jun2010\Mar2009_X3DAudio_x64.cab
+_CommonRedist\DirectX\Jun2010\Mar2009_X3DAudio_x86.cab
+_CommonRedist\DirectX\Jun2010\Mar2009_XACT_x64.cab
+_CommonRedist\DirectX\Jun2010\Mar2009_XACT_x86.cab
+_CommonRedist\DirectX\Jun2010\Mar2009_XAudio_x64.cab
+_CommonRedist\DirectX\Jun2010\Mar2009_XAudio_x86.cab
+_CommonRedist\DirectX\Jun2010\Nov2007_d3dx10_36_x64.cab
+_CommonRedist\DirectX\Jun2010\Nov2007_d3dx10_36_x86.cab
+_CommonRedist\DirectX\Jun2010\Nov2007_d3dx9_36_x64.cab
+_CommonRedist\DirectX\Jun2010\Nov2007_d3dx9_36_x86.cab
+_CommonRedist\DirectX\Jun2010\NOV2007_X3DAudio_x64.cab
+_CommonRedist\DirectX\Jun2010\NOV2007_X3DAudio_x86.cab
+_CommonRedist\DirectX\Jun2010\NOV2007_XACT_x64.cab
+_CommonRedist\DirectX\Jun2010\NOV2007_XACT_x86.cab
+_CommonRedist\DirectX\Jun2010\Nov2008_d3dx10_40_x64.cab
+_CommonRedist\DirectX\Jun2010\Nov2008_d3dx10_40_x86.cab
+_CommonRedist\DirectX\Jun2010\Nov2008_d3dx9_40_x64.cab
+_CommonRedist\DirectX\Jun2010\Nov2008_d3dx9_40_x86.cab
+_CommonRedist\DirectX\Jun2010\Nov2008_X3DAudio_x64.cab
+_CommonRedist\DirectX\Jun2010\Nov2008_X3DAudio_x86.cab
+_CommonRedist\DirectX\Jun2010\Nov2008_XACT_x64.cab
+_CommonRedist\DirectX\Jun2010\Nov2008_XACT_x86.cab
+_CommonRedist\DirectX\Jun2010\Nov2008_XAudio_x64.cab
+_CommonRedist\DirectX\Jun2010\Nov2008_XAudio_x86.cab
+_CommonRedist\DirectX\Jun2010\Oct2005_xinput_x64.cab
+_CommonRedist\DirectX\Jun2010\Oct2005_xinput_x86.cab
+_CommonRedist\DirectX\Jun2010\OCT2006_d3dx9_31_x64.cab
+_CommonRedist\DirectX\Jun2010\OCT2006_d3dx9_31_x86.cab
+_CommonRedist\DirectX\Jun2010\OCT2006_XACT_x64.cab
+_CommonRedist\DirectX\Jun2010\OCT2006_XACT_x86.cab
+_CommonRedist\DotNet\4.0\dotNetFx40_Full_x86_x64.exe
+_CommonRedist\DotNet\4.0\installscript.vdf
+_CommonRedist\DotNet\4.0\Microsoft .NET Framework 4.0.cmd
+_CommonRedist\vcredist\2012\vcredist_x64.exe
+_CommonRedist\vcredist\2012\vcredist_x86.exe
+_CommonRedist\vcredist\2012\installscript.vdf
+```
+
+
 ## Checksums
-- [IW6-MP.md5](../blob/master/Checksums/IW6-MP.md5)
-  - No incluye Idiomas, SP ni DLCs.
-- [IW6-MP-English.md5](../blob/master/Checksums/IW6-MP-English.md5)
-  - Solo incluye archivos afectados por el idioma inglés, no incluye SP ni DLCs.
-- [IW6-MP-Russian.md5](../blob/master/Checksums/IW6-MP-Russian.md5)
-  - Solo incluye archivos afectados por el idioma ruso, no incluye SP ni DLCs.
-- [IW6-DLC-Onslaught.md5](../blob/master/Checksums/IW6-DLC-Onslaught.md5)
-  - DLC en Inglés
-- [IW6-DLC-Devastation.md5](../blob/master/Checksums/IW6-DLC-Devastation.md5)
-  - DLC en Inglés
-- [IW6-DLC-Invasion.md5](../blob/master/Checksums/IW6-DLC-Invasion.md5)
-  - DLC en Inglés
-- [IW6-DLC-Nemesis.md5](../blob/master/Checksums/IW6-DLC-Nemesis.md5)
-  - DLC en Inglés
+- [IW6-SCR.md5](../blob/master/Checksums/IW6-SCR.md5)
+  - Steamworks Common Redistributables
+- [IW6-EN.md5](../blob/master/Checksums/IW6-EN.md5)
+  - Inglés - Campaña + Extinción + Multijugador + DLC
+    - No incluye *Drill Instructor Voice Pack* ni *Snoop Dogg Voice Pack*
+- [IW6-ES.md5](../blob/master/Checksums/IW6-ES.md5)
+  - Español - Campaña + Extinción + Multijugador + DLC
+    - No incluye *Drill Instructor Voice Pack* ni *Snoop Dogg Voice Pack*
