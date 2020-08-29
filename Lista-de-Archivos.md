@@ -9,6 +9,7 @@
 ```
 // Descargados
 PlusIW6.exe
+clientversion.txt
 LibPM.dll
 steam_api64.dll
 
@@ -22,6 +23,26 @@ players2\keys_mp.cfg
 players2\settings_c.zip.iw6
 players2\settings_m.zip.iw6
 Call Of Duty GhostsSettings.ini
+```
+
+
+## CDX
+- Archivos de **CODEX**, no incluido en PlusIW6.
+  - Como verás, PlusIW6 y CDX no pueden estar juntos porque ambos usan su propio `steam_api64.dll`.
+```
+// Descargados
+steam_api64.dll
+codex.ini
+
+
+// Generados
+__iw6sp64_ship (Archivo Oculto)
+main\save
+players2\config.cfg
+players2\keys.cfg
+players2\settings_c.zip.iw6
+players2\settings_s.zip.iw6
+players2\savegame.svg
 ```
 
 

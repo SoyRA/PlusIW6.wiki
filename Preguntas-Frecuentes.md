@@ -21,9 +21,11 @@
 ## ¿Puedo jugar al Modo Campaña con PlusIW6?
 - La respuesta simple es que **NO**, dado que **PlusIW6** es solo para el **Modo Extinción** / **Multijugador**.
   - Además de que PlusIW6 edita algunos [archivos del juego](../wiki/Lista-de-Archivos#plusiw6), no te dejaría iniciarlo con Steam o con algún [Crack](https://ybin.me/p/ea551b3b37fc6f7e#osw7EQPH3CMcSAUPZimtZERTx4vS4vUkQSIosqVwBAA=).
+    - Pero puedes intentar de tener [Steam y PlusIW6 usando Enlace Simbólico](../wiki/Steam-y-PlusIW6-usando-Enlace-Simbólico) (si es que no tienes espacio suficiente para tener 2 copias del juego).
 
 ## ¿Puedo tener el juego de Steam y PlusIW6 en la misma carpeta?
 - No, dado que PlusIW6 edita algunos [archivos del juego](../wiki/Lista-de-Archivos#plusiw6).
+  - Pero puedes intentar de tener [Steam y PlusIW6 usando Enlace Simbólico](../wiki/Steam-y-PlusIW6-usando-Enlace-Simbólico) (si es que no tienes espacio suficiente para tener 2 copias del juego).
 
 ## ¿Puedo tener VAC o Game Ban por usar PlusIW6?
 - No, dado que usan servidores diferentes.
